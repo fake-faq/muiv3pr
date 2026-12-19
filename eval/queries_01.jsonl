@@ -1,0 +1,5 @@
+{"id": "q01-1", "query": "статьи о дифференцируемости нормы банахова пространства", "relevant_fields": ["moc:Title", "moc:Abstract"], "relevant_docs": []}
+{"id": "q01-2", "query": "работы об устойчивости нечётких систем Такаги — Сугено", "relevant_fields": ["moc:Title", "moc:Abstract"], "relevant_docs": []}
+{"id": "q01-3", "query": "статьи о краевых задачах для эллиптических уравнений", "relevant_fields": ["moc:Title", "moc:Abstract"], "relevant_docs": []}
+{"id": "q01-4", "query": "публикации о треугольных нормах и их генераторах", "relevant_fields": ["moc:Title", "moc:Abstract"], "relevant_docs": []}
+{"id": "q01-5", "query": "статьи о сетевой структуре библиотек формальной математики", "relevant_fields": ["moc:Title", "moc:Abstract"], "relevant_docs": []}

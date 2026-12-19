@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import re
+import unicodedata
 from typing import Dict, List, Optional, Sequence, Tuple
 
 from mathkg.common import MP, normalize_name, org_iri, person_iri, platform_iri, slug
@@ -112,12 +113,14 @@ NON_PERSON_WORDS = {
     "институт", "академия", "факультет", "кафедра", "центр", "лаборатория", "москва", "россия",
 }
 
+NAME_UP = r"A-ZА-ЯЁÀ-ÖØ-ÞĀ-Ž"
+NAME_LO = r"a-zа-яёß-öø-ÿā-ž"
 AUTHOR_ITEM_RX = re.compile(
-    r"(?:"
-    r"(?P<init1>[A-ZА-ЯЁ]\.(?:\s*[A-ZА-ЯЁ]\.)?)\s*(?P<sur1>[A-ZА-ЯЁ][a-zа-яё'’-]{2,})|"
-    r"(?P<first3>[A-ZА-ЯЁ][a-zа-яё]{1,})\s+(?:(?P<mid3>[A-ZА-ЯЁ]\.)\s+)?(?P<sur3>[A-ZА-ЯЁ][a-zа-яё'’-]{2,})|"
-    r"(?P<sur2>[A-ZА-ЯЁ][a-zа-яё'’-]{2,})\s+(?P<init2>[A-ZА-ЯЁ]\.(?:\s*[A-ZА-ЯЁ]\.)?)(?!\s+[A-ZА-ЯЁ][a-zа-яё]{2,})"
-    r")(?P<idx>[⁰¹²³⁴⁵⁶⁷⁸⁹*†‡]+(?:,[⁰¹²³⁴⁵⁶⁷⁸⁹*†‡]+)*|(?:\d+(?:,\d+)*))?",
+    rf"(?:"
+    rf"(?P<init1>[{NAME_UP}]\.(?:\s*[{NAME_UP}]\.)?)\s*(?P<sur1>[{NAME_UP}][{NAME_LO}'’\-]{{2,}})|"
+    rf"(?P<first3>[{NAME_UP}][{NAME_LO}]{{1,}})\s+(?:(?P<mid3>[{NAME_UP}]\.)\s+)?(?P<sur3>[{NAME_UP}][{NAME_LO}'’\-]{{2,}})|"
+    rf"(?P<sur2>[{NAME_UP}][{NAME_LO}'’\-]{{2,}})\s+(?P<init2>[{NAME_UP}]\.(?:\s*[{NAME_UP}]\.)?)(?!\s+[{NAME_UP}][{NAME_LO}]{{2,}})"
+    rf")(?P<idx>[⁰¹²³⁴⁵⁶⁷⁸⁹*†‡]+(?:,[⁰¹²³⁴⁵⁶⁷⁸⁹*†‡]+)*|(?:\d+(?:,\d+)*))?",
 )
 
 ORG_PREFIX_RX = re.compile(
@@ -164,9 +167,36 @@ def _is_valid_person_tokens(words: Sequence[str]) -> bool:
     return True
 
 
+def _fold_latin_diacritics(s: str) -> str:
+    """Снимает диакритику у латиницы (Dvořák -> Dvorak), не трогая кириллицу."""
+    return "".join(
+        unicodedata.normalize("NFKD", c)[0] if 0xC0 <= ord(c) <= 0x24F else c
+        for c in unicodedata.normalize("NFC", s)
+    )
+
+
+def _norm_msc(code: str) -> Optional[str]:
+    """Нормализует код MSC к строгому формату: 46B20, 46Bxx или 46-XX."""
+    c = code.strip()
+    if re.fullmatch(r"\d{2}[A-Za-z]\d{2}", c):
+        return c[:2] + c[2].upper() + c[3:]
+    if re.fullmatch(r"\d{2}[A-Za-z][Xx]{2}", c):
+        return c[:2] + c[2].upper() + "xx"
+    if re.fullmatch(r"\d{2}-[Xx]{2}", c):
+        return c[:2] + "-XX"
+    return None
+
+
+def _person_iri_safe(surname: str, initials: str) -> str:
+    return person_iri(_fold_latin_diacritics(surname), _fold_latin_diacritics(initials))
+
+
 def _parse_person_name(raw_name: str) -> Optional[Tuple[str, str, str, str]]:
     """Возвращает (display_name, surname, initials, full_name_or_empty) или None."""
-    name = _clean_space(raw_name.strip(" ,.;:*†‡⁰¹²³⁴⁵⁶⁷⁸⁹"))
+    name = _clean_space(raw_name.strip(" ,;:*†‡⁰¹²³⁴⁵⁶⁷⁸⁹"))
+    # Убираем точку только если это не инициал в конце вида «Иванов А. Б.»
+    if name.endswith(".") and not re.search(rf"\b[{NAME_UP}]\.$", name):
+        name = name[:-1].rstrip()
     if not name or ORG_CUE_RX.search(name):
         return None
     tokens = name.split()
@@ -176,13 +206,13 @@ def _parse_person_name(raw_name: str) -> Optional[Tuple[str, str, str, str]]:
         return None
 
     # Формат «Иванов А. Б.»
-    if len(tokens[0]) >= 3 and "." not in tokens[0] and all(re.fullmatch(r"[A-ZА-ЯЁ]\.", t) for t in tokens[1:]):
+    if len(tokens[0]) >= 3 and "." not in tokens[0] and all(re.fullmatch(rf"[{NAME_UP}]\.", t) for t in tokens[1:]):
         surname = tokens[0]
         initials = " ".join(tokens[1:])
         return name, surname, initials, ""
 
     # Формат «А. Б. Иванов»
-    if all(re.fullmatch(r"[A-ZА-ЯЁ]\.", t) for t in tokens[:-1]) and len(tokens[-1]) >= 3:
+    if all(re.fullmatch(rf"[{NAME_UP}]\.", t) for t in tokens[:-1]) and len(tokens[-1]) >= 3:
         surname = tokens[-1]
         initials = " ".join(tokens[:-1])
         return name, surname, initials, ""
@@ -208,6 +238,7 @@ def _extract_title(doc: Doc, head: str) -> Optional[Tuple[int, int, str]]:
         and (ln["bbox"][2] - ln["bbox"][0]) > (ln["bbox"][3] - ln["bbox"][1])
         and not UDC_RX.search(ln["text"])
         and not MSC_RX.search(ln["text"])
+        and not DOI_RX.search(ln["text"])
         and not EMAIL_RX.search(ln["text"])
         and not CITE_RU_RX.search(ln["text"])
         and not CITE_EN_VOL_RX.search(ln["text"])
@@ -369,13 +400,43 @@ def _split_author_org_zone(zone: str, zone_offset: int) -> Tuple[List[dict], Lis
             continue
         line_start = zone_offset + m_line.start()
         line_end = zone_offset + m_line.end()
-        if UDC_RX.search(raw_line) or MSC_RX.search(raw_line) or DOI_RX.search(raw_line):
+        if UDC_RX.search(raw_line) or MSC_RX.search(raw_line) or DOI_RX.search(raw_line) or ISSN_RX.search(raw_line):
             continue
         if ARXIV_RX.search(raw_line) or RECEIVED_CTX_RX.search(raw_line):
             continue
+        if CITE_RU_RX.search(raw_line) or CITE_EN_VOL_RX.search(raw_line) or CITE_EN_SHORT_RX.search(raw_line):
+            continue
+
+        # Смешанная строка вида «A. B. Ivanov, Universidade Federal do Rio de Janeiro»
+        has_org_cue = bool(ORG_CUE_RX.search(raw_line))
+        if has_org_cue and "," in raw_line:
+            left_part, right_part = raw_line.split(",", 1)
+            if ORG_CUE_RX.search(right_part) and not ORG_CUE_RX.search(left_part):
+                am_left = AUTHOR_ITEM_RX.match(left_part.strip())
+                if am_left:
+                    idx_raw = am_left.group("idx")
+                    raw_name = am_left.group(0)
+                    if idx_raw:
+                        raw_name = raw_name[:len(raw_name) - len(idx_raw)]
+                    parsed_left = _parse_person_name(raw_name)
+                    if parsed_left and am_left.end() >= len(left_part.strip()) - 1:
+                        disp, sur, init, full = parsed_left
+                        authors.append({
+                            "name": disp,
+                            "surname": sur,
+                            "initials": init,
+                            "full_name": full,
+                            "indices": _norm_sup(idx_raw),
+                            "start": line_start,
+                            "end": line_start + am_left.end(),
+                            "method": "rule",
+                            "confidence": 0.85,
+                        })
+                        raw_line = right_part.strip()
+                        line_start = zone_offset + m_line.start() + m_line.group(0).find(raw_line)
+                        has_org_cue = bool(ORG_CUE_RX.search(raw_line))
 
         pref_m = ORG_PREFIX_RX.match(raw_line)
-        has_org_cue = bool(ORG_CUE_RX.search(raw_line))
         has_email = bool(EMAIL_RX.search(raw_line))
 
         # Строка организации
@@ -464,13 +525,13 @@ def _run_ner_stage(zone: str, zone_offset: int, authors: List[dict], orgs: List[
     authors[:] = kept_authors
 
     # Добавляем авторов, найденных NER и пропущенных правилами
-    existing_iris = {person_iri(a["surname"], a["initials"]) for a in authors}
+    existing_iris = {_person_iri_safe(a["surname"], a["initials"]) for a in authors}
     for s0, s1, word, sc in per_spans:
         parsed = _parse_person_name(word)
         if not parsed:
             continue
         disp, sur, init, full = parsed
-        pi = person_iri(sur, init)
+        pi = _person_iri_safe(sur, init)
         if pi in existing_iris:
             continue
         existing_iris.add(pi)
@@ -592,7 +653,7 @@ def _run_llm_stage(doc: Doc, cite: Dict[str, Optional[str]], authors: List[dict]
                     "confidence": 0.75,
                 })
 
-    existing_authors = {person_iri(a["surname"], a["initials"]) for a in authors}
+    existing_authors = {_person_iri_safe(a["surname"], a["initials"]) for a in authors}
     for au in parsed_json.get("authors") or []:
         if not isinstance(au, dict):
             continue
@@ -603,7 +664,7 @@ def _run_llm_stage(doc: Doc, cite: Dict[str, Optional[str]], authors: List[dict]
         if not parsed:
             continue
         disp, sur, init, full = parsed
-        pi = person_iri(sur, init)
+        pi = _person_iri_safe(sur, init)
         if pi in existing_authors:
             continue
         existing_authors.add(pi)
@@ -658,7 +719,8 @@ def extract_metadata(doc: Doc, ctx: Context) -> Facts:
     # 2. Аннотация (с меткой на основном языке или позиционный фоллбек)
     abs_m_ru = ABSTRACT_RU_RX.search(head)
     abs_m_en = ABSTRACT_EN_RX.search(head)
-    abs_first = abs_m_ru or abs_m_en
+    abs_hits = [m for m in (abs_m_ru, abs_m_en) if m]
+    abs_first = min(abs_hits, key=lambda m: m.start()) if abs_hits else None
     zone_end = abs_first.start() if abs_first else min(kw_start, 2500)
 
     abs_res = _extract_abstract(doc, head, title_end, kw_start)
@@ -707,7 +769,7 @@ def extract_metadata(doc: Doc, ctx: Context) -> Facts:
     seen_msc = set()
     for msc_m in MSC_RX.finditer(doc.text[:20000]):
         for code in re.split(r"\s*[,;]\s*", msc_m.group(1)):
-            c = code.strip()
+            c = _norm_msc(code)
             if c and c not in seen_msc:
                 seen_msc.add(c)
                 facts.add(d, "moc:hasMSCCode", c, literal=True, start=msc_m.start(1), end=msc_m.end(1))
@@ -770,7 +832,7 @@ def extract_metadata(doc: Doc, ctx: Context) -> Facts:
     seen_authors = set()
     author_iris_in_order: List[Tuple[str, dict]] = []
     for idx_a, a in enumerate(authors):
-        pi = person_iri(a["surname"], a["initials"])
+        pi = _person_iri_safe(a["surname"], a["initials"])
         if pi in seen_authors:
             continue
         seen_authors.add(pi)
@@ -779,7 +841,8 @@ def extract_metadata(doc: Doc, ctx: Context) -> Facts:
         kw_pos = {"start": a["start"], "end": a["end"]} if a["start"] >= 0 else {}
         facts.add(pi, "rdf:type", "scilibreco:Author", method=a["method"], confidence=a["confidence"])
         facts.add(pi, "scilibreco:hasName", a["name"], literal=True, method=a["method"], confidence=a["confidence"])
-        facts.add(pi, "scilibreco:hasNormalizedName", slug(f"{a['surname']} {a['initials']}").replace("-", " "),
+        facts.add(pi, "scilibreco:hasNormalizedName",
+                  slug(f"{_fold_latin_diacritics(a['surname'])} {_fold_latin_diacritics(a['initials'])}").replace("-", " "),
                   literal=True)
         if a["full_name"]:
             facts.add(pi, "scilibreco:hasFullName", a["full_name"], literal=True)
@@ -796,7 +859,7 @@ def extract_metadata(doc: Doc, ctx: Context) -> Facts:
             facts.add(pi, "scilibreco:hasAffiliation", oi, method=a["method"], confidence=a["confidence"])
 
         # Привязка e-mail по транслиту фамилии (или позиционно, если число совпало)
-        sur_slug = slug(a["surname"])
+        sur_slug = slug(_fold_latin_diacritics(a["surname"]))
         matched_email = next((em for em in emails if sur_slug[:4] and sur_slug[:4] in em), None)
         if matched_email is None and len(emails) == len(authors) and idx_a < len(emails):
             matched_email = emails[idx_a]
