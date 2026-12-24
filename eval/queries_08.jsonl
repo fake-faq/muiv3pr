@@ -1,0 +1,5 @@
+{"id": "q08-1", "query": "применение леммы о максимальном элементе в доказательстве", "relevant_fields": ["moc:Paragraph", "moc:Proof"], "relevant_docs": []}
+{"id": "q08-2", "query": "использование неравенства (20) для оценки производной", "relevant_fields": ["moc:Paragraph", "moc:Proof"], "relevant_docs": []}
+{"id": "q08-3", "query": "результат, полученный ранее в работе [5]", "relevant_fields": ["moc:Paragraph", "moc:Proof"], "relevant_docs": []}
+{"id": "q08-4", "query": "следствие основной теоремы для частного случая", "relevant_fields": ["moc:Paragraph", "moc:Proof"], "relevant_docs": []}
+{"id": "q08-5", "query": "обобщение теоремы о квадратичной устойчивости", "relevant_fields": ["moc:Paragraph", "moc:Proof"], "relevant_docs": []}

@@ -1,0 +1,76 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поиск и доказательства · Карпов О. Д.</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162f3a;background:#f4f6f6;font:15px/1.53 "Segoe UI",Arial,sans-serif}
+header{background:#102e3c;color:white;border-bottom:4px solid #3fb9a6}
+.wrap{max-width:1180px;margin:auto;padding:24px 30px}
+header .wrap,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,32px);letter-spacing:-.7px}h2{font-size:21px;line-height:1.28;margin:10px 0}
+h3{font-size:17px;margin:12px 0 8px}small,.sub{color:#516974;font-size:13px}
+header .sub{color:#acd3da}header b{font-size:18px}
+button,select{cursor:pointer;font:inherit;color:inherit;background:white;border:1px solid #c9d6d8;border-radius:9px;padding:10px 15px}
+button:hover,select:hover{border-color:#168075}button.active{background:#075e58;border-color:#075e58;color:white}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+select{font-weight:600;width:100%;padding:14px;white-space:normal;height:auto}#notice{margin:9px 0 16px}
+.grid{display:grid;grid-template-columns:minmax(0, .92fr) minmax(0,1.65fr);gap:18px;align-items:start}
+#matches button{display:block;width:100%;margin:8px 0;text-align:left;padding:13px 15px;overflow-wrap:anywhere}
+#matches .chosen{border:2px solid #138279;padding:12px 14px;background:#edf9f7}
+#matches b{font-size:14px}#matches p{font-size:14px;line-height:1.42;margin-top:8px}
+article{border:1px solid #d5dfe0;background:white;border-radius:12px;padding:22px;overflow-wrap:anywhere}
+.tag{color:#09655b;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:.7px}
+a{color:#09655b;text-underline-offset:3px}blockquote{margin:12px 0 20px;font:17px/1.53 Georgia,serif;padding:14px 18px;background:#f4f6f7;border-left:3px solid #aebfc6}
+.branch{border-left:2px solid #a6d9d4;padding-left:13px;margin:10px 0}
+details{border:1px solid #d6e5e3;border-radius:9px;padding:10px 12px;margin:8px 0;background:#fcfefd}
+summary{cursor:pointer;color:#115e57;font-weight:600}
+details p{font-size:14px;margin:7px 0}
+mark{background:#c2f0e2;color:#103e3e;padding:1px 3px}
+.warn{color:#924318;background:#fff2db;border-radius:6px;padding:7px 10px}
+footer{padding:18px 0 0;border-top:1px solid #cad7d8;margin-top:24px}
+@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}.grid>*{min-width:0}#qmobile{display:block;font-size:14px;margin-top:8px}.wrap{padding:16px}article{padding:14px}#matches{display:flex;gap:7px;overflow:auto}#matches button{min-width:215px}#matches p{display:none}nav button{font-size:13px;padding:8px}select{font-size:14px}.branch{padding-left:6px}details{padding:8px}h2{font-size:18px}}
+@media(min-width:781px){#qmobile{display:none}}
+</style>
+<header><div class="wrap"><div><div class="sub">ВАРИАНТ 08 &nbsp; / &nbsp; ЭТАПЫ 9–10</div><h1>Поиск и доказательства</h1></div><div><b>Карпов Олег Денисович</b><div class="sub" id="stats"></div></div></div></header>
+<main class="wrap"><nav><button id="local">Локальная проверка</button><button id="group">Запросы из задания</button></nav>
+<label class="tag" for="question">Выберите запрос</label>
+<select id="question"></select><div id="qmobile"></div><div id="notice" class="sub"></div>
+<div class="grid"><section><div class="row"><b>Первые 5 результатов</b><small>Сходство E5</small></div><div id="matches"></div></section><article id="detail"></article></div>
+<footer class="sub">Сохранённая выдача FAISS по десяти статьям arXiv. Число рядом с фрагментом показывает косинусное сходство. Отсутствие связи в графе не исключает ссылку в оригинале. Для нового запроса используйте run910.py с параметром --query.</footer></main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const cut=(s,n)=>esc(s.length>n?s.slice(0,n)+'…':s);
+let group=0,active;
+el('stats').textContent='10 статей  ·  '+data.s.fragments+' фрагмента  ·  '+data.s.dependencies+' зависимостей';
+function choose(i){
+ group=i;el('local').classList.toggle('active',!i);el('group').classList.toggle('active',!!i);
+ el('question').innerHTML=data.sets[i].map((q,j)=>'<option value="'+j+'">'+(j+1)+'. '+esc(q.query)+'</option>').join('');
+ show(0)
+}
+function show(index){
+ active=data.sets[group][index];el('qmobile').textContent=active.query;
+ el('notice').className=group?'warn':'sub';
+ el('notice').textContent=group?'Показаны только кандидаты на локальных статьях. Общий набор группы пока недоступен.':'Целевой фрагмент '+active.key+'  ·  стр. '+active.page+'  ·  '+(active.rank?'позиция '+active.rank+' из 5':'вне первой пятёрки')+'  ·  в топ-5 найдено '+data.s.metrics.hit5+' из 5 локальных примеров';
+ el('matches').innerHTML=active.hits.map((x,i)=>'<button><div class="row"><b>'+(i+1)+'. '+esc(x.key)+'</b><span class="tag">'+x.score.toFixed(3)+'</span></div><small>'+esc(x.card.hit.label)+' · стр. '+x.card.hit.page+(x.key===active.key?' · цель':'')+'</small><p>'+cut(x.passage,105)+'</p></button>').join('');
+ [...el('matches').children].forEach((b,j)=>b.onclick=()=>openHit(j));openHit(active.rank?active.rank-1:0)
+}
+const page=x=>x.page?' · стр. '+x.page:'';
+function branch(x,level=0){
+ return (x.proofs||[]).map(p=>'<div class="branch"><b>'+esc(p.label)+page(p)+'</b><p class="sub">'+cut(p.excerpt,165)+'</p>'+
+ (p.uses.length?p.uses.map(u=>{
+ let e=u.evidence;
+ return '<details '+(level===0&&u.rel==='usesLemma'?'open':'')+'><summary>'+esc(u.label)+page(u)+(e.flag==='ok'?'':' · проверить')+'</summary><p>'+cut(u.excerpt,160)+'</p>'+
+ (e.quote?'<p class="sub">Ссылка на стр. '+e.page+' · …'+esc(e.left.slice(-42))+'<mark>'+esc(e.quote)+'</mark>'+esc(e.right.slice(0,36))+'…</p>':'')+
+ (e.flag!=='ok'?'<p class="warn">Нужно сверить заголовок доказательства с PDF. Ветвь остановлена.</p>':u.cycle?'<p>Повтор узла. Обход остановлен.</p>':level===1?'<small>Второй уровень зависимости</small>':branch(u,level+1)||(u.rel==='usesDefinition'?'':'<p class="sub">Доказательство в графе не найдено.</p>'))+'</details>'}).join(''):'<p class="sub">Зависимости не распознаны.</p>')+'</div>').join('')
+}
+function openHit(i){
+ [...el('matches').children].forEach((b,j)=>b.classList.toggle('chosen',i===j));
+ const x=active.hits[i],c=x.card,r=c.root;
+ const url='https://arxiv.org/pdf/'+encodeURIComponent(x.arxiv)+'#page='+c.hit.page;
+ let related=c.refs.filter(v=>!v.rel.startsWith('uses')||!r.proofs.length);
+ el('detail').innerHTML='<div class="row"><span class="tag">'+esc(x.key)+page(c.hit)+'</span><a target="_blank" rel="noopener noreferrer" href="'+url+'">Открыть PDF ↗</a></div><h2>'+esc(x.title)+'</h2><blockquote>'+cut(x.passage,255)+'</blockquote>'+
+ (r.proofs.length?'<h3>'+esc(r.label)+' · зависимости</h3>'+branch(r):r.unassigned?'<div class="warn">Не установлено, что доказывается.</div>':'')+
+ (related.length?'<h3>Другие ссылки фрагмента</h3>'+related.map(t=>'<details><summary>'+esc(t.label)+page(t)+'</summary><p>'+esc(t.excerpt)+'</p><small>'+esc(t.rel)+'</small></details>').join(''):'')
+}
+el('question').onchange=e=>show(Number(e.target.value));el('local').onclick=()=>choose(0);el('group').onclick=()=>choose(1);choose(0)
+</script></html>

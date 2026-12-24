@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Связи в доказательствах · Карпов О. Д.</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#142f40;font:16px/1.5 "Segoe UI",Arial,sans-serif}
+header{background:#112e40;color:white;border-bottom:4px solid #45c3ad}main,header>div{max-width:1150px;margin:auto;padding:23px 26px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,32px);letter-spacing:-.7px}h2{font-size:20px;margin-bottom:12px}h3{font-size:16px}
+small,.small{font-size:13px;color:#516878}header small{color:#b4dce4}b{font-weight:650}button,select,input{font:inherit;border:1px solid #bfd0d4;background:white;color:inherit;border-radius:9px;padding:10px 13px;max-width:100%}button,select{cursor:pointer}button:hover,select:hover{border-color:#108575}button:disabled{opacity:.55}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.primary,button.on{background:#086a61;color:white;border-color:#086a61}
+.box{padding:20px;background:white;border-radius:13px;border:1px solid #d6e0e4;margin-bottom:16px;min-width:0;overflow-wrap:anywhere}
+#quiz{display:grid;grid-template-columns:minmax(0,32fr) minmax(0,68fr);gap:16px;align-items:start}
+#examples button{width:100%;margin-top:7px;text-align:left;font-size:14px}
+#examples .sel{background:#e2f6f1;border-color:#189987;color:#004e47;font-weight:600}
+#query{display:flex;gap:8px;margin-bottom:16px}input{flex:1;min-width:0}
+#status{font-size:13px;color:#05695e;font-weight:650;letter-spacing:.3px}
+#answer{white-space:pre-line;font-size:19px;font-weight:600;line-height:1.55;padding:16px;border-radius:9px;background:#e4f6f1;color:#07584f;margin:13px 0}
+#answer.warn{background:#fcf1d9;color:#72471b}section{margin-top:15px}blockquote{padding:13px 16px;font:17px/1.55 Georgia,serif;background:#f3f6f7;margin:8px 0;border-left:3px solid #92b6bd;white-space:pre-line}
+mark{background:#a6e9d8;padding:1px 3px;color:#143f41}a{color:#086a61;text-underline-offset:3px}hr{border:0;border-top:1px solid #dce5e7;margin:16px 0}
+#stop{background:transparent;color:white;font-size:13px}#stop[hidden], [hidden]{display:none!important}
+ol{padding-left:20px}li{margin:9px 0}code{color:#0e625b;font-size:14px}footer{margin-top:12px;padding:15px 0;border-top:1px solid #c9d6d9}
+@media(max-width:750px){main,header>div{padding:15px}#quiz{grid-template-columns:minmax(0,1fr);gap:0}.box{padding:14px}#examples{display:flex;gap:8px;overflow:auto}#examples button{min-width:235px}#query{flex-wrap:wrap}#query input{order:-1;min-width:100%}nav button{font-size:14px;padding:8px}#answer{font-size:16px}h2{font-size:18px}}
+</style>
+<header><div class="row"><div><small>ВАРИАНТ 08　 /　 ЛОКАЛЬНЫЙ АГЕНТ</small><h1>Связи в доказательствах</h1></div><div><b>Карпов Олег Денисович</b><br><small id="status0">10 статей arXiv · 95 зависимостей</small></div><button id="stop" hidden>Завершить</button></div></header>
+<main><nav><button class="on">Вопросы к статьям</button><button>Новый PDF</button><button>Проверка MCP</button></nav>
+<form id="query" hidden><select id="doc" aria-label="Статья"><option value="">Все статьи</option></select><input id="q" maxlength="600" required placeholder="Например, где используется формула (9)?" aria-label="Вопрос"><button id="ask" class="primary">Спросить</button></form>
+<div id="quiz"><aside class="box"><h3>Примеры вопросов</h3><div id="examples"></div><hr><small id="hint">Сохранённые ответы локального запуска. Новые вопросы можно задать при запуске программы.</small></aside>
+<div class="box" aria-live="polite"><div id="status"></div><h2 id="question"></h2><div id="answer"></div><div id="trace" class="small"></div><div id="evidence"></div></div></div>
+<div class="box" id="pdf" hidden></div><div class="box" id="mcp" hidden></div>
+
+<footer class="small">Локальная проверка · 10 статей arXiv. Источник ответа указан рядом с цитатой. Для официальной оценки нужен общий набор группы.</footer></main>
+<script>
+let live=/*LIVE*/; const data=/*PAYLOAD*/, el=id=>document.getElementById(id);
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const tabs=['quiz','pdf','mcp'];
+const nav=[...document.querySelectorAll('nav button')];nav.forEach((b,i)=>b.onclick=()=>{tabs.forEach((name,j)=>{el(name).hidden=i!==j;nav[j].classList.toggle('on',i===j)});el('query').hidden=!live||i!==0});
+function show(x,i=-1){
+ el('question').textContent=x.question;el('answer').textContent=x.text;el('answer').className=x.status==='ok'?'':'warn';
+ el('status').textContent=({ok:'ОТВЕТ ПО ГРАФУ',empty:'СВЯЗЬ НЕ НАЙДЕНА',review:'НУЖНА ПРОВЕРКА',candidates:'РЕЗУЛЬТАТЫ ПОИСКА',missing:'НЕТ СТАТЬИ',clarify:'НУЖНО УТОЧНЕНИЕ'})[x.status];
+ el('trace').textContent=[x.mode,...x.tools].filter(Boolean).join('  ·  ');
+ [...el('examples').children].forEach((b,j)=>b.classList.toggle('sel',i===j));el('doc').value=data.docs.includes(x.doc)?x.doc:'';
+ el('evidence').innerHTML=x.sources.map(s=>'<section><hr><div class="row"><b>'+esc(s.label)+'</b><a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/'+encodeURIComponent(s.arxiv)+'#page='+s.page+'">'+esc(s.doc)+' · стр. '+s.page+' ↗</a></div><blockquote>…'+esc(s.left)+'<mark>'+esc(s.quote)+'</mark>'+esc(s.right)+'…</blockquote><small>'+esc(s.module)+' · '+esc(s.method)+' · '+esc(s.tag)+' · символы ['+s.start+', '+s.end+')</small></section>').join('');
+}
+data.docs.forEach(d=>el('doc').add(new Option(d,d)));
+data.answers.forEach((a,i)=>{let b=document.createElement('button');b.textContent=a.question;b.onclick=()=>show(a,i);el('examples').appendChild(b)});show(data.answers[0],0);
+const p=data.pdf,m=data.mcp;
+el('pdf').innerHTML='<h2>'+esc(p.kind)+'</h2><p>'+esc(p.name)+' · '+p.layers.length+' модулей · связей m08 — '+p.n_refs+'</p><hr><h3>Граф зависимостей</h3>'+(p.edges.map(e=>'<section><b>'+esc(e.source)+' → '+esc(e.used)+'</b><br><small>Стр. '+e.page+' · '+esc(e.rel)+' · '+esc(e.method)+' · «'+esc(e.quote)+'»</small></section>').join('')||'<p>Явных зависимостей не найдено.</p>')+'<hr><h3>Порядок обработки</h3><ol>'+p.layers.map(t=>'<li>Слой '+t.layer+' · <code>'+esc(t.name)+'</code> · фрагментов '+t.fragments+' · связей '+t.relations+'</li>').join('')+'</ol>';
+el('mcp').innerHTML='<h2>Проверка пройдена · MCP '+esc(m.version)+'</h2><p>Клиент запустил локальный сервер через стандартные потоки процесса (stdio) и запросил список инструментов.</p><ol>'+m.tools.map(t=>'<li><code>'+esc(t)+'</code></li>').join('')+'</ol><hr><p>В статье K08_01 инструмент extract_references повторно нашёл '+m.links+' связей по правилам этапа 5. В графе этапа 8 инструмент statement_dependency_graph вернул '+m.edges+' зависимостей. Проверена связь теоремы 2 с леммой 2.</p>';
+if(live){
+ el('query').hidden=el('stop').hidden=false;el('hint').textContent='Выбери статью или напиши её код в вопросе. Код в тексте имеет приоритет. Для поиска по всему корпусу выбери «Все статьи».';
+ const post=async(path,obj)=>{const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)});return r.json()};
+ el('query').onsubmit=async e=>{e.preventDefault();el('ask').disabled=true;el('status').textContent='ИДЁТ ПРОВЕРКА…';try{const x=await post('ask',{q:el('q').value,doc:el('doc').value});if(x.error)el('status').textContent=x.error;else show(x)}catch{el('status').textContent='Интерфейс остановлен. Повторный запуск — python students/08_karpov/run.py agent.'}finally{el('ask').disabled=false}};
+ el('stop').onclick=async()=>{await post('stop',{});el('stop').disabled=true;el('stop').textContent='Остановлено';el('query').hidden=true;el('hint').textContent='Сервер остановлен. Примеры остаются доступны.';live=false;};
+}
+</script></html>

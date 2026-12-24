@@ -1,0 +1,799 @@
+{
+  "stage": 6,
+  "profile": "pymupdf23",
+  "check": {
+    "module": "extract_references",
+    "docs": 10,
+    "errors": [],
+    "counts": {
+      "→moc:citesBibliographicReference": 376,
+      "→moc:refersToDefinition": 7,
+      "→moc:refersToStatement": 111,
+      "→moc:usesLemma": 50,
+      "→moc:usesDefinition": 5,
+      "→moc:refersToTheorem": 111,
+      "→moc:usesTheorem": 16,
+      "→moc:refersToFormula": 197,
+      "→moc:refersToSection": 10,
+      "→moc:usesResult": 24,
+      "→moc:refersToFigure": 23,
+      "→moc:hasConsequence": 2,
+      "→moc:refersToTable": 11,
+      "→moc:specializes": 1
+    },
+    "ms_per_doc": 1771.0,
+    "passed": true
+  },
+  "score": {
+    "all": {
+      "tp": 249,
+      "fp": 12,
+      "fn": 1,
+      "n": 250,
+      "precision": 0.954,
+      "recall": 0.996,
+      "f1": 0.9746
+    },
+    "uses": {
+      "tp": 87,
+      "fp": 8,
+      "fn": 0,
+      "n": 87,
+      "precision": 0.9158,
+      "recall": 1.0,
+      "f1": 0.956
+    },
+    "bib": {
+      "tp": 78,
+      "fp": 4,
+      "fn": 0,
+      "n": 78,
+      "precision": 0.9512,
+      "recall": 1.0,
+      "f1": 0.975
+    },
+    "pdf": {
+      "tp": 119,
+      "fp": 4,
+      "fn": 1,
+      "n": 120,
+      "precision": 0.9675,
+      "recall": 0.9917,
+      "f1": 0.9794
+    }
+  },
+  "total": 944,
+  "proofs": 93,
+  "with_refs": 71,
+  "with_uses": 54,
+  "bridges": 7,
+  "dependencies": 95,
+  "missing": 17,
+  "issues": [
+    {
+      "doc_id": "K08_04",
+      "proof": "prf-0004",
+      "header": "Proposition 9",
+      "m07": "st-0009",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_05",
+      "proof": "prf-0002",
+      "header": "Theorem 1",
+      "m07": "st-0001",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_06",
+      "proof": "prf-0017",
+      "header": "Theorem 6.2",
+      "m07": "st-0024",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_08",
+      "proof": "prf-0003",
+      "header": "Theorem 1.1",
+      "m07": "st-0008",
+      "suggested": "st-0001"
+    },
+    {
+      "doc_id": "K08_09",
+      "proof": "prf-0003",
+      "header": "Theorem 4.1",
+      "m07": "st-0001",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0001",
+      "header": "Theorem 2.1",
+      "m07": "st-0007",
+      "suggested": "st-0001"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0002",
+      "header": "Theorem 2.2",
+      "m07": "st-0007",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0003",
+      "header": "Theorem 2.3",
+      "m07": "st-0007",
+      "suggested": "st-0003"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0004",
+      "header": "Theorem 2.4",
+      "m07": "st-0008",
+      "suggested": "st-0004"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0005",
+      "header": "Theorem 3.1",
+      "m07": "st-0009",
+      "suggested": null
+    }
+  ],
+  "only_other": 17,
+  "self_raw": [
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0004",
+      "source": "st-0004",
+      "label": "Theorem 2.4",
+      "pred": "moc:usesLemma",
+      "target": "st-0008",
+      "used": "Lemma A.1",
+      "m07": "st-0008",
+      "m07_self": true,
+      "self_link": false,
+      "method": "rule",
+      "page": 13,
+      "quote": "Lemma A.1"
+    }
+  ],
+  "self_remaining": 0,
+  "local_errors": 0,
+  "semantic": [
+    [
+      "K08_07",
+      "Lemma 3.3",
+      "moc:hasConsequence",
+      "Theorem 3.1",
+      "Theorem 3.1. The proof follows immediately from Lemma 3.3"
+    ],
+    [
+      "K08_07",
+      "Lemma 3.6",
+      "moc:hasConsequence",
+      "Theorem 3.1",
+      "Theorem 3.1. The proof follows immediately from Lemma 3.3 and Lemma 3.6"
+    ],
+    [
+      "K08_08",
+      "Theorem 1.2",
+      "moc:specializes",
+      "Theorem 1.1",
+      "Theorem 1.2 is Theorem 1.1 for d = 1"
+    ]
+  ],
+  "seconds": {
+    "K08_01": 0.018,
+    "K08_02": 2.967,
+    "K08_03": 1.922,
+    "K08_04": 0.029,
+    "K08_05": 1.178,
+    "K08_06": 0.029,
+    "K08_07": 10.007,
+    "K08_08": 0.031,
+    "K08_09": 1.476,
+    "K08_10": 0.053
+  },
+  "decisions": [
+    {
+      "doc_id": "K08_02",
+      "start": 17469,
+      "end": 17479,
+      "page": 7,
+      "ref": "этой леммы",
+      "subj": "prf-0009",
+      "support": [
+        "st-0006"
+      ],
+      "in_proof": true,
+      "sentence": "иначе в графе GK∪{a} будет больше одного отделимого множества, что противоречит лемме 3 (отметим, что для применения этой леммы мы используем условие χ ≥4).",
+      "context": "m = 1. В этом случае W содержит некоторую вершину e из K. Если a принадлежит W, то e = c,",
+      "options": {
+        "A": {
+          "id": "st-0006",
+          "label": "Лемма 3",
+          "kind": "Lemma",
+          "page": 4
+        }
+      },
+      "answer": "A",
+      "first_token_p": 0.410296,
+      "cached": false,
+      "pred": "moc:usesLemma",
+      "target": "st-0006",
+      "label": "Лемма 3",
+      "status": "duplicate"
+    },
+    {
+      "doc_id": "K08_02",
+      "start": 28534,
+      "end": 28549,
+      "page": 11,
+      "ref": "этого следствия",
+      "subj": "p-0092",
+      "support": [
+        "st-0011"
+      ],
+      "in_proof": false,
+      "sentence": "етствующего утверждения для квазигрупп [3, 4] (заметим, что приведенное в настоящей работе для полноты доказательство этого следствия на порядок проще доказательства для квазигрупп), а из предложения 3, наоборот, следует существ",
+      "context": "атем n-арную квазигруппу порядка q2, следствие 4 является, вообще говоря, следствием соотв",
+      "options": {
+        "A": {
+          "id": "st-0011",
+          "label": "Следствие 4",
+          "kind": "Corollary",
+          "page": 7
+        }
+      },
+      "answer": "A",
+      "first_token_p": 0.780356,
+      "cached": false,
+      "pred": "moc:refersToStatement",
+      "target": "st-0011",
+      "label": "Следствие 4",
+      "status": "duplicate"
+    },
+    {
+      "doc_id": "K08_03",
+      "start": 25607,
+      "end": 25619,
+      "page": 20,
+      "ref": "этой теоремы",
+      "subj": "p-0531",
+      "support": [
+        "st-0003"
+      ],
+      "in_proof": false,
+      "sentence": "Для доказательства этой теоремы мы введем дополнительные леммы,",
+      "context": "нства: F(yk) −F(x) ≤ 2∥x∥2 и k X 2 , √λi Pk i=1 ∥yi −˜xi−1∥2 ≤∥x∗∥2 Ai λi i=1 1 −σ2 .",
+      "options": {
+        "A": {
+          "id": "st-0003",
+          "label": "Теорема 3",
+          "kind": "Theorem",
+          "page": 20
+        },
+        "B": {
+          "id": "st-0002",
+          "label": "Теорема 2",
+          "kind": "Theorem",
+          "page": 6
+        },
+        "C": {
+          "id": "st-0001",
+          "label": "Теорема 1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "C",
+      "first_token_p": 0.344798,
+      "cached": false,
+      "status": "review",
+      "label": "Теорема 1",
+      "target": "st-0001"
+    },
+    {
+      "doc_id": "K08_05",
+      "start": 23239,
+      "end": 23249,
+      "page": 11,
+      "ref": "this lemma",
+      "subj": "p-0123",
+      "support": [
+        "st-0011"
+      ],
+      "in_proof": false,
+      "sentence": "Note also that an easier approximate version of this lemma would suffice as well, but for simplicity we use this lemma.",
+      "context": "we pay is that two short diagonals might be missing which is allowed in our application.",
+      "options": {
+        "A": {
+          "id": "st-0011",
+          "label": "Lemma 10",
+          "kind": "Lemma",
+          "page": 10
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.63537,
+      "cached": false,
+      "status": "abstain"
+    },
+    {
+      "doc_id": "K08_05",
+      "start": 23299,
+      "end": 23309,
+      "page": 11,
+      "ref": "this lemma",
+      "subj": "p-0123",
+      "support": [
+        "st-0011"
+      ],
+      "in_proof": false,
+      "sentence": "Note also that an easier approximate version of this lemma would suffice as well, but for simplicity we use this lemma.",
+      "context": "we pay is that two short diagonals might be missing which is allowed in our application.",
+      "options": {
+        "A": {
+          "id": "st-0011",
+          "label": "Lemma 10",
+          "kind": "Lemma",
+          "page": 10
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.63537,
+      "cached": false,
+      "status": "abstain"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 8230,
+      "end": 8241,
+      "page": 5,
+      "ref": "this result",
+      "subj": "p-0043",
+      "support": [
+        "st-0001"
+      ],
+      "in_proof": false,
+      "sentence": "Since it remains hard to solve 3-Free-Flood-It on trees, this result does not imply that the number of moves required to flood a graph with only a polynomial numbe",
+      "context": "ouring ω from colour-set C. Then, for any d ∈C, mG(G, ω, d) = min mT(T, ω, d). T∈T (G)",
+      "options": {
+        "A": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.689567,
+      "cached": false,
+      "status": "abstain"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 15893,
+      "end": 15904,
+      "page": 8,
+      "ref": "This result",
+      "subj": "p-0094",
+      "support": [
+        "st-0003"
+      ],
+      "in_proof": false,
+      "sentence": "This result is easily applied to give a lower bound on mG(G, ω, d).",
+      "context": ") ≤mT(T, ω, d) + 1 ≤|SA| + | ˜ SB| + 1 ≤|SA| + |SB|, completing the proof of the claim.",
+      "options": {
+        "A": {
+          "id": "st-0003",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 5
+        },
+        "B": {
+          "id": "st-0002",
+          "label": "Lemma 3.2",
+          "kind": "Lemma",
+          "page": 5
+        },
+        "C": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "C",
+      "first_token_p": 0.276597,
+      "cached": false,
+      "status": "review",
+      "label": "Theorem 3.1",
+      "target": "st-0001"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 24853,
+      "end": 24869,
+      "page": 13,
+      "ref": "our main theorem",
+      "subj": "p-0146",
+      "support": [],
+      "in_proof": false,
+      "sentence": "Together with the preceding results, this proves our main theorem.",
+      "context": "′, α(ω, T ′), d) by inductive hypothesis = mT ′(T ′, ω, d) ≤mT(T, ω, d), as required.",
+      "options": {
+        "A": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "A",
+      "first_token_p": 0.425065,
+      "cached": false,
+      "pred": "moc:refersToTheorem",
+      "target": "st-0001",
+      "label": "Theorem 3.1",
+      "status": "added"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 26035,
+      "end": 26046,
+      "page": 14,
+      "ref": "this result",
+      "subj": "p-0152",
+      "support": [
+        "st-0008"
+      ],
+      "in_proof": false,
+      "sentence": "We now generalise this result even further, demonstrating that we do not in fact require A and B to be disjoint.",
+      "context": ") ≤mT(T, ω, d) ≤mTA(TA, ω|A, d) + mTB(TB, ω|B, d) = mG[A](A, ω|A, d) + mG[B](B, ω|B, d).",
+      "options": {
+        "A": {
+          "id": "st-0008",
+          "label": "Corollary 3.7",
+          "kind": "Corollary",
+          "page": 13
+        },
+        "B": {
+          "id": "st-0007",
+          "label": "Lemma 3.6",
+          "kind": "Lemma",
+          "page": 12
+        },
+        "C": {
+          "id": "st-0006",
+          "label": "Lemma 3.5",
+          "kind": "Lemma",
+          "page": 11
+        },
+        "D": {
+          "id": "st-0005",
+          "label": "Lemma 3.4",
+          "kind": "Lemma",
+          "page": 10
+        },
+        "E": {
+          "id": "st-0004",
+          "label": "Lemma 3.3",
+          "kind": "Lemma",
+          "page": 8
+        },
+        "F": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.391837,
+      "cached": false,
+      "status": "abstain"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 41233,
+      "end": 41244,
+      "page": 22,
+      "ref": "this result",
+      "subj": "p-0229",
+      "support": [
+        "st-0012"
+      ],
+      "in_proof": false,
+      "sentence": "We use this result to give a dynamic programming algorithm to solve k- Linking-Flood-It in polynomial time, for a",
+      "context": "from Corollary 3.11 that, for any U ⊆V (G), mT (T, ω|T, d). mG(U, ω, d) = min T∈T (U,G)",
+      "options": {
+        "A": {
+          "id": "st-0016",
+          "label": "Theorem 4.4",
+          "kind": "Theorem",
+          "page": 21
+        },
+        "B": {
+          "id": "st-0015",
+          "label": "Theorem 4.3",
+          "kind": "Theorem",
+          "page": 19
+        },
+        "C": {
+          "id": "st-0014",
+          "label": "Corollary 4.2",
+          "kind": "Corollary",
+          "page": 18
+        },
+        "D": {
+          "id": "st-0013",
+          "label": "Theorem 4.1",
+          "kind": "Theorem",
+          "page": 18
+        },
+        "E": {
+          "id": "st-0012",
+          "label": "Corollary 3.11",
+          "kind": "Corollary",
+          "page": 17
+        },
+        "F": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "E",
+      "first_token_p": 0.795117,
+      "cached": false,
+      "pred": "moc:refersToStatement",
+      "target": "st-0012",
+      "label": "Corollary 3.11",
+      "status": "added"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 47096,
+      "end": 47106,
+      "page": 25,
+      "ref": "this claim",
+      "subj": "p-0267",
+      "support": [
+        "st-0003",
+        "st-0018"
+      ],
+      "in_proof": false,
+      "sentence": "To see that it is sufficient to prove this claim, first observe that the claim implies immediately that",
+      "context": "e have mT (T, ω|T, d1) ≤ min T∈Ti(W,G) f(W1 ∪{x1}, ω, d1, j1) + f(W2 ∪{x2}, ω, d1, j2).",
+      "options": {
+        "A": {
+          "id": "st-0018",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 25
+        },
+        "B": {
+          "id": "st-0003",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 5
+        }
+      },
+      "status": "deferred"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 50371,
+      "end": 50382,
+      "page": 27,
+      "ref": "this result",
+      "subj": "p-0286",
+      "support": [],
+      "in_proof": false,
+      "sentence": "Using this result, we saw that Free-Flood-It, and the fixed variant, are solvable in polynomial time on graphs w",
+      "context": "ver all spanning trees T of G, of the number of moves required to flood T with colour d.",
+      "options": {
+        "A": {
+          "id": "st-0018",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 25
+        },
+        "B": {
+          "id": "st-0017",
+          "label": "Theorem 5.1",
+          "kind": "Theorem",
+          "page": 22
+        },
+        "C": {
+          "id": "st-0016",
+          "label": "Theorem 4.4",
+          "kind": "Theorem",
+          "page": 21
+        },
+        "D": {
+          "id": "st-0015",
+          "label": "Theorem 4.3",
+          "kind": "Theorem",
+          "page": 19
+        },
+        "E": {
+          "id": "st-0014",
+          "label": "Corollary 4.2",
+          "kind": "Corollary",
+          "page": 18
+        },
+        "F": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "status": "deferred"
+    },
+    {
+      "doc_id": "K08_09",
+      "start": 26970,
+      "end": 26984,
+      "page": 8,
+      "ref": "that statement",
+      "subj": "p-0120",
+      "support": [],
+      "in_proof": false,
+      "sentence": "(i) and (iii) in that statement, one can disentangle the respective roles played by the difference in means (a “translation” e",
+      "context": "e, we revisit the Feldman-H´ajek conditions: by separating condition (ii) from conditions",
+      "options": {
+        "A": {
+          "id": "st-0003",
+          "label": "Theorem 4.3",
+          "kind": "Theorem",
+          "page": 7
+        },
+        "B": {
+          "id": "st-0002",
+          "label": "Corollary 4.2",
+          "kind": "Corollary",
+          "page": 7
+        },
+        "C": {
+          "id": "st-0001",
+          "label": "Theorem 4.1",
+          "kind": "Theorem",
+          "page": 7
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.78637,
+      "cached": false,
+      "status": "abstain"
+    }
+  ],
+  "counts": {
+    "duplicate": 2,
+    "review": 2,
+    "abstain": 5,
+    "added": 2,
+    "deferred": 2
+  },
+  "per_doc": {
+    "K08_01": 0,
+    "K08_02": 2,
+    "K08_03": 1,
+    "K08_04": 0,
+    "K08_05": 2,
+    "K08_06": 0,
+    "K08_07": 7,
+    "K08_08": 0,
+    "K08_09": 1,
+    "K08_10": 0
+  },
+  "scope": 123,
+  "n_gold": 250,
+  "versions": {
+    "base": 0.7726,
+    "rules": 0.9746
+  },
+  "device": "CPU",
+  "load_s": 5.65,
+  "dtype": "torch.bfloat16",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "torch": "2.10.0+cpu",
+  "transformers": "4.57.6",
+  "deferred_results": [
+    {
+      "doc_id": "K08_07",
+      "start": 47096,
+      "end": 47106,
+      "page": 25,
+      "ref": "this claim",
+      "subj": "p-0267",
+      "support": [
+        "st-0003",
+        "st-0018"
+      ],
+      "in_proof": false,
+      "sentence": "To see that it is sufficient to prove this claim, first observe that the claim implies immediately that",
+      "context": "e have mT (T, ω|T, d1) ≤ min T∈Ti(W,G) f(W1 ∪{x1}, ω, d1, j1) + f(W2 ∪{x2}, ω, d1, j2).",
+      "options": {
+        "A": {
+          "id": "st-0018",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 25
+        },
+        "B": {
+          "id": "st-0003",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 5
+        }
+      },
+      "answer": "X",
+      "first_token_p": 0.597549,
+      "cached": false,
+      "status": "abstain"
+    },
+    {
+      "doc_id": "K08_07",
+      "start": 50371,
+      "end": 50382,
+      "page": 27,
+      "ref": "this result",
+      "subj": "p-0286",
+      "support": [],
+      "in_proof": false,
+      "sentence": "Using this result, we saw that Free-Flood-It, and the fixed variant, are solvable in polynomial time on graphs w",
+      "context": "ver all spanning trees T of G, of the number of moves required to flood T with colour d.",
+      "options": {
+        "A": {
+          "id": "st-0018",
+          "label": "Claim",
+          "kind": "Claim",
+          "page": 25
+        },
+        "B": {
+          "id": "st-0017",
+          "label": "Theorem 5.1",
+          "kind": "Theorem",
+          "page": 22
+        },
+        "C": {
+          "id": "st-0016",
+          "label": "Theorem 4.4",
+          "kind": "Theorem",
+          "page": 21
+        },
+        "D": {
+          "id": "st-0015",
+          "label": "Theorem 4.3",
+          "kind": "Theorem",
+          "page": 19
+        },
+        "E": {
+          "id": "st-0014",
+          "label": "Corollary 4.2",
+          "kind": "Corollary",
+          "page": 18
+        },
+        "F": {
+          "id": "st-0001",
+          "label": "Theorem 3.1",
+          "kind": "Theorem",
+          "page": 4
+        }
+      },
+      "answer": "A",
+      "first_token_p": 0.370867,
+      "cached": false,
+      "status": "review",
+      "label": "Claim",
+      "target": "st-0018"
+    }
+  ]
+}

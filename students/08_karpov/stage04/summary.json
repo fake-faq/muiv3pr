@@ -1,0 +1,342 @@
+{
+  "profile": "pymupdf23",
+  "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+  "device": "CPU",
+  "load_s": 6.3,
+  "torch": "2.10.0+cpu",
+  "transformers": "4.57.6",
+  "dtype": "torch.float32",
+  "rules_check": {
+    "module": "extract_references",
+    "docs": 10,
+    "errors": [],
+    "counts": {
+      "→moc:citesBibliographicReference": 376,
+      "→moc:refersToDefinition": 7,
+      "→moc:refersToStatement": 110,
+      "→moc:usesLemma": 50,
+      "→moc:usesDefinition": 5,
+      "→moc:refersToTheorem": 110,
+      "→moc:usesTheorem": 16,
+      "→moc:refersToFormula": 197,
+      "→moc:refersToSection": 10,
+      "→moc:usesResult": 24,
+      "→moc:refersToFigure": 23,
+      "→moc:refersToTable": 11
+    },
+    "ms_per_doc": 19.6,
+    "passed": true
+  },
+  "model_check": {
+    "module": "extract_references",
+    "docs": 10,
+    "errors": [
+      "среднее время 5824 мс на статью больше 2000 мс"
+    ],
+    "counts": {
+      "→moc:citesBibliographicReference": 376,
+      "→moc:refersToDefinition": 7,
+      "→moc:refersToStatement": 110,
+      "→moc:usesLemma": 50,
+      "→moc:usesDefinition": 5,
+      "→moc:refersToTheorem": 110,
+      "→moc:usesTheorem": 16,
+      "→moc:refersToFormula": 197,
+      "→moc:refersToSection": 10,
+      "→moc:usesResult": 24,
+      "→moc:refersToFigure": 23,
+      "→moc:refersToTable": 11
+    },
+    "ms_per_doc": 5824.1,
+    "passed": false
+  },
+  "docs": [
+    "K08_01",
+    "K08_02",
+    "K08_03",
+    "K08_04",
+    "K08_05",
+    "K08_06",
+    "K08_07",
+    "K08_08",
+    "K08_09",
+    "K08_10"
+  ],
+  "tune": [
+    "K08_01",
+    "K08_03",
+    "K08_05",
+    "K08_07",
+    "K08_09"
+  ],
+  "test": [
+    "K08_02",
+    "K08_04",
+    "K08_06",
+    "K08_08",
+    "K08_10"
+  ],
+  "best": {
+    "variant": "A",
+    "threshold": 0.95,
+    "tp": 109,
+    "fp": 6,
+    "fn": 0,
+    "n": 109,
+    "precision": 0.9478,
+    "recall": 1.0,
+    "f1": 0.9732
+  },
+  "trials": [
+    {
+      "variant": "A",
+      "threshold": 0.5,
+      "tp": 108,
+      "fp": 7,
+      "fn": 1,
+      "n": 109,
+      "precision": 0.9391,
+      "recall": 0.9908,
+      "f1": 0.9643
+    },
+    {
+      "variant": "A",
+      "threshold": 0.65,
+      "tp": 109,
+      "fp": 6,
+      "fn": 0,
+      "n": 109,
+      "precision": 0.9478,
+      "recall": 1.0,
+      "f1": 0.9732
+    },
+    {
+      "variant": "A",
+      "threshold": 0.75,
+      "tp": 109,
+      "fp": 6,
+      "fn": 0,
+      "n": 109,
+      "precision": 0.9478,
+      "recall": 1.0,
+      "f1": 0.9732
+    },
+    {
+      "variant": "A",
+      "threshold": 0.8,
+      "tp": 109,
+      "fp": 6,
+      "fn": 0,
+      "n": 109,
+      "precision": 0.9478,
+      "recall": 1.0,
+      "f1": 0.9732
+    },
+    {
+      "variant": "A",
+      "threshold": 0.9,
+      "tp": 109,
+      "fp": 6,
+      "fn": 0,
+      "n": 109,
+      "precision": 0.9478,
+      "recall": 1.0,
+      "f1": 0.9732
+    },
+    {
+      "variant": "A",
+      "threshold": 0.95,
+      "tp": 109,
+      "fp": 6,
+      "fn": 0,
+      "n": 109,
+      "precision": 0.9478,
+      "recall": 1.0,
+      "f1": 0.9732
+    },
+    {
+      "variant": "B",
+      "threshold": 0.5,
+      "tp": 88,
+      "fp": 27,
+      "fn": 21,
+      "n": 109,
+      "precision": 0.7652,
+      "recall": 0.8073,
+      "f1": 0.7857
+    },
+    {
+      "variant": "B",
+      "threshold": 0.65,
+      "tp": 93,
+      "fp": 22,
+      "fn": 16,
+      "n": 109,
+      "precision": 0.8087,
+      "recall": 0.8532,
+      "f1": 0.8304
+    },
+    {
+      "variant": "B",
+      "threshold": 0.75,
+      "tp": 100,
+      "fp": 15,
+      "fn": 9,
+      "n": 109,
+      "precision": 0.8696,
+      "recall": 0.9174,
+      "f1": 0.8929
+    },
+    {
+      "variant": "B",
+      "threshold": 0.8,
+      "tp": 103,
+      "fp": 12,
+      "fn": 6,
+      "n": 109,
+      "precision": 0.8957,
+      "recall": 0.945,
+      "f1": 0.9196
+    },
+    {
+      "variant": "B",
+      "threshold": 0.9,
+      "tp": 107,
+      "fp": 8,
+      "fn": 2,
+      "n": 109,
+      "precision": 0.9304,
+      "recall": 0.9817,
+      "f1": 0.9554
+    },
+    {
+      "variant": "B",
+      "threshold": 0.95,
+      "tp": 108,
+      "fp": 7,
+      "fn": 1,
+      "n": 109,
+      "precision": 0.9391,
+      "recall": 0.9908,
+      "f1": 0.9643
+    }
+  ],
+  "scores": {
+    "tune": {
+      "rules": {
+        "tp": 109,
+        "fp": 6,
+        "fn": 0,
+        "n": 109,
+        "precision": 0.9478,
+        "recall": 1.0,
+        "f1": 0.9732
+      },
+      "model": {
+        "tp": 109,
+        "fp": 6,
+        "fn": 0,
+        "n": 109,
+        "precision": 0.9478,
+        "recall": 1.0,
+        "f1": 0.9732
+      }
+    },
+    "test": {
+      "rules": {
+        "tp": 140,
+        "fp": 6,
+        "fn": 1,
+        "n": 141,
+        "precision": 0.9589,
+        "recall": 0.9929,
+        "f1": 0.9756
+      },
+      "model": {
+        "tp": 140,
+        "fp": 6,
+        "fn": 1,
+        "n": 141,
+        "precision": 0.9589,
+        "recall": 0.9929,
+        "f1": 0.9756
+      }
+    },
+    "all": {
+      "rules": {
+        "tp": 249,
+        "fp": 12,
+        "fn": 1,
+        "n": 250,
+        "precision": 0.954,
+        "recall": 0.996,
+        "f1": 0.9746
+      },
+      "model": {
+        "tp": 249,
+        "fp": 12,
+        "fn": 1,
+        "n": 250,
+        "precision": 0.954,
+        "recall": 0.996,
+        "f1": 0.9746
+      }
+    }
+  },
+  "candidates": 95,
+  "accepted": 1,
+  "changed": 0,
+  "silver": {
+    "use": 30
+  },
+  "labels": {
+    "compare": 13,
+    "use": 76,
+    "generalize": 5,
+    "mention": 1
+  },
+  "scope": 123,
+  "unresolved": 29,
+  "by_doc": {
+    "K08_01": {
+      "n": 6,
+      "seconds": 3.38
+    },
+    "K08_02": {
+      "n": 21,
+      "seconds": 10.903
+    },
+    "K08_03": {
+      "n": 5,
+      "seconds": 1.346
+    },
+    "K08_04": {
+      "n": 20,
+      "seconds": 16.418
+    },
+    "K08_05": {
+      "n": 5,
+      "seconds": 3.619
+    },
+    "K08_06": {
+      "n": 14,
+      "seconds": 8.444
+    },
+    "K08_07": {
+      "n": 15,
+      "seconds": 8.928
+    },
+    "K08_08": {
+      "n": 4,
+      "seconds": 3.184
+    },
+    "K08_09": {
+      "n": 4,
+      "seconds": 1.53
+    },
+    "K08_10": {
+      "n": 1,
+      "seconds": 0.489
+    }
+  }
+}

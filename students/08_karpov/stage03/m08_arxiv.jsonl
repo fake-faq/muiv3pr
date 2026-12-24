@@ -1,0 +1,249 @@
+{"doc_id": "K08_01", "subj": "prf-0001", "pred": "moc:refersToFormula", "obj": "f-0018", "subj_quote": "Доказательство. Покажем, что t0 <"}
+{"doc_id": "K08_01", "subj": "prf-0001", "pred": "moc:citesBibliographicReference", "obj": "ref-10", "subj_quote": "Доказательство. Покажем, что t0 <", "obj_quote": "Magaril-Ilyaev G.G., Tihomirov V."}
+{"doc_id": "K08_01", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Доказательство теоремы 1.\n\nШаг 1.", "obj_quote": "Лемма 1. Функция h = hc(f),ε : [−"}
+{"doc_id": "K08_01", "subj": "prf-0002", "pred": "moc:usesDefinition", "obj": "def-0001", "subj_quote": "Доказательство теоремы 1.\n\nШаг 1.", "obj_quote": "Определение 1. Пусть M — гладкая "}
+{"doc_id": "K08_01", "subj": "prf-0002", "pred": "moc:usesDefinition", "obj": "def-0002", "subj_quote": "Доказательство теоремы 1.\n\nШаг 1.", "obj_quote": "Определение 2 (специальные оснаще"}
+{"doc_id": "K08_01", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0018", "subj_quote": "Доказательство теоремы 1.\n\nШаг 1."}
+{"doc_id": "K08_01", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0026", "subj_quote": "Доказательство теоремы 1.\n\nШаг 1."}
+{"doc_id": "K08_01", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-04", "subj_quote": "Доказательство. Первое утверждени", "obj_quote": "Кудрявцева\n\nЕ.А.,\n\nТопология\n\nпро"}
+{"doc_id": "K08_01", "subj": "prf-0003", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Доказательство. Первое утверждени", "obj_quote": "Теорема 1. Пусть M — замкнутая ор"}
+{"doc_id": "K08_01", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-03", "subj_quote": "Доказательство. Первое утверждени", "obj_quote": "Кудрявцева Е.А., О гомотопическом"}
+{"doc_id": "K08_01", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-14", "subj_quote": "Доказательство. Первое утверждени", "obj_quote": "Фоменко А.Т., Фукс Д.Б., Курс гом"}
+{"doc_id": "K08_01", "subj": "prf-0004", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Доказательство теоремы 2. По теор", "obj_quote": "Теорема 1. Пусть M — замкнутая ор"}
+{"doc_id": "K08_01", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0004", "subj_quote": "Доказательство теоремы 2. По теор", "obj_quote": "Лемма 2. Имеется D0-эквивариантны"}
+{"doc_id": "K08_01", "subj": "prf-0004", "pred": "moc:refersToFormula", "obj": "f-0094", "subj_quote": "Доказательство теоремы 2. По теор"}
+{"doc_id": "K08_01", "subj": "prf-0004", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "subj_quote": "Доказательство теоремы 2. По теор", "obj_quote": "Кудрявцева Е.А., Пермяков Д.А., О"}
+{"doc_id": "K08_01", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "obj_quote": "Кудрявцева Е.А., Пермяков Д.А., О"}
+{"doc_id": "K08_01", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-06", "obj_quote": "Фоменко А.Т., Теория Морса интегр"}
+{"doc_id": "K08_01", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-07", "obj_quote": "Матвеев С.В., Фоменко А.Т., Теори"}
+{"doc_id": "K08_01", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-08", "obj_quote": "Матвеев С.В., Фоменко А.Т., Шарко"}
+{"doc_id": "K08_01", "subj": "p-0145", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "obj_quote": "Кудрявцева Е.А., Пермяков Д.А., О"}
+{"doc_id": "K08_01", "subj": "p-0163", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "obj_quote": "Кудрявцева Е.А., Пермяков Д.А., О"}
+{"doc_id": "K08_01", "subj": "p-0163", "pred": "moc:citesBibliographicReference", "obj": "ref-11", "obj_quote": "Smale S., Diffeomorphisms of the "}
+{"doc_id": "K08_01", "subj": "p-0163", "pred": "moc:citesBibliographicReference", "obj": "ref-12", "obj_quote": "Earle C.J., Eells J. (Jr.), The d"}
+{"doc_id": "K08_01", "subj": "p-0163", "pred": "moc:citesBibliographicReference", "obj": "ref-13", "obj_quote": "Earle C.J., Eells J. (Jr.), A fib"}
+{"doc_id": "K08_02", "subj": "prf-0003", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Доказательство. Допустим, в разби", "obj_quote": "Лемма 2. Множество вершин W графа"}
+{"doc_id": "K08_02", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Доказательство. Обозначим W0 = W,", "obj_quote": "Лемма 2. Множество вершин W графа"}
+{"doc_id": "K08_02", "subj": "prf-0005", "pred": "moc:usesResult", "obj": "st-0003", "subj_quote": "Доказательство. Пусть W — нетриви", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "prf-0005", "pred": "moc:usesResult", "obj": "st-0004", "subj_quote": "Доказательство. Пусть W — нетриви", "obj_quote": "Следствие 2. Пусть любая вершина "}
+{"doc_id": "K08_02", "subj": "prf-0006", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Доказательство. Пусть D = (V, E) ", "obj_quote": "Лемма 2. Множество вершин W графа"}
+{"doc_id": "K08_02", "subj": "prf-0006", "pred": "moc:usesResult", "obj": "st-0003", "subj_quote": "Доказательство. Пусть D = (V, E) ", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "prf-0006", "pred": "moc:usesResult", "obj": "st-0004", "subj_quote": "Доказательство. Пусть D = (V, E) ", "obj_quote": "Следствие 2. Пусть любая вершина "}
+{"doc_id": "K08_02", "subj": "prf-0007", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Доказательство. Пусть граф G имее", "obj_quote": "Лемма 3. Пусть D — разделимый гра"}
+{"doc_id": "K08_02", "subj": "prf-0008", "pred": "moc:usesResult", "obj": "st-0003", "subj_quote": "Доказательство. Без потери общнос", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "prf-0008", "pred": "moc:usesResult", "obj": "st-0004", "subj_quote": "Доказательство. Без потери общнос", "obj_quote": "Следствие 2. Пусть любая вершина "}
+{"doc_id": "K08_02", "subj": "prf-0009", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Доказательство. Возьмем произволь", "obj_quote": "Лемма 3. Пусть D — разделимый гра"}
+{"doc_id": "K08_02", "subj": "prf-0009", "pred": "moc:usesResult", "obj": "st-0003", "subj_quote": "Доказательство. Возьмем произволь", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "prf-0010", "pred": "moc:usesResult", "obj": "st-0008", "subj_quote": "Доказательство. Пусть χ — максима", "obj_quote": "Предложение 1. Пусть в графе G по"}
+{"doc_id": "K08_02", "subj": "prf-0010", "pred": "moc:usesResult", "obj": "st-0009", "subj_quote": "Доказательство. Пусть χ — максима", "obj_quote": "Предложение 2. Пусть GK — неразде"}
+{"doc_id": "K08_02", "subj": "prf-0011", "pred": "moc:usesResult", "obj": "st-0003", "subj_quote": "Доказательство. Предположим от пр", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "prf-0013", "pred": "moc:usesLemma", "obj": "st-0014", "subj_quote": "Доказательство. С учетом леммы 5,", "obj_quote": "Лемма 5. Множество графов, соотве"}
+{"doc_id": "K08_02", "subj": "prf-0013", "pred": "moc:refersToFormula", "obj": "f-0036", "subj_quote": "Доказательство. С учетом леммы 5,"}
+{"doc_id": "K08_02", "subj": "prf-0013", "pred": "moc:refersToFormula", "obj": "f-0042", "subj_quote": "Доказательство. С учетом леммы 5,"}
+{"doc_id": "K08_02", "subj": "prf-0014", "pred": "moc:citesBibliographicReference", "obj": "ref-10", "subj_quote": "Доказательство. Без потери общности положим W = ", "obj_quote": "В. Н. Потапов and Д. С. Кротов. А"}
+{"doc_id": "K08_02", "subj": "p-0013", "pred": "moc:refersToSection", "obj": "sec-0002", "obj_quote": "2. Разделимость графов\n\nБудем рас"}
+{"doc_id": "K08_02", "subj": "p-0013", "pred": "moc:refersToTheorem", "obj": "st-0012", "obj_quote": "Теорема 1. Если при удалении любо"}
+{"doc_id": "K08_02", "subj": "p-0013", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "Д. С. Кротов.\n\nО связи свитчингов"}
+{"doc_id": "K08_02", "subj": "p-0013", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "obj_quote": "E. A. Bespalov.\n\nOn switching non"}
+{"doc_id": "K08_02", "subj": "p-0014", "pred": "moc:refersToSection", "obj": "sec-0003", "obj_quote": "3. Функции и квазигруппы\n\nВ этом "}
+{"doc_id": "K08_02", "subj": "p-0014", "pred": "moc:refersToStatement", "obj": "st-0017", "obj_quote": "Предложение 5. n-Арная квазигрупп"}
+{"doc_id": "K08_02", "subj": "p-0014", "pred": "moc:refersToStatement", "obj": "st-0015", "obj_quote": "Предложение 4. Квадратичная части"}
+{"doc_id": "K08_02", "subj": "p-0066", "pred": "moc:refersToStatement", "obj": "st-0011", "obj_quote": "Следствие 4. Если все подграфы по"}
+{"doc_id": "K08_02", "subj": "p-0066", "pred": "moc:refersToStatement", "obj": "st-0003", "obj_quote": "Следствие 1. Пусть множество верш"}
+{"doc_id": "K08_02", "subj": "p-0066", "pred": "moc:refersToStatement", "obj": "st-0004", "obj_quote": "Следствие 2. Пусть любая вершина "}
+{"doc_id": "K08_03", "subj": "prf-0001", "pred": "moc:usesLemma", "obj": "st-0004", "subj_quote": "Доказательство. Из Леммы 1) можно", "obj_quote": "Лемма 1. Пусть ψ0(x) = 1\n\n2∥x −x0"}
+{"doc_id": "K08_03", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0104", "subj_quote": "Доказательство. Во-первых, просты"}
+{"doc_id": "K08_03", "subj": "prf-0003", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Доказательство. Используем Лемму ", "obj_quote": "Лемма 3. Для любого x верно следу"}
+{"doc_id": "K08_03", "subj": "prf-0004", "pred": "moc:refersToFormula", "obj": "f-0118", "subj_quote": "Доказательство. Из условия оптима"}
+{"doc_id": "K08_03", "subj": "prf-0004", "pred": "moc:refersToFormula", "obj": "f-0117", "subj_quote": "Доказательство. Из условия оптима", "obj_quote": "2 ≤λk+1 Lp · ∥yk+1 −˜xk∥p−1 (p −1"}
+{"doc_id": "K08_03", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0010", "subj_quote": "Доказательство. Так как функция F"}
+{"doc_id": "K08_03", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0029", "subj_quote": "Доказательство. Так как функция F"}
+{"doc_id": "K08_03", "subj": "p-0039", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "Alkousa,\n\nM.,\n\nDvinskikh,\n\nD.,\n\nS"}
+{"doc_id": "K08_03", "subj": "p-0039", "pred": "moc:citesBibliographicReference", "obj": "ref-10", "obj_quote": "Ivanova A., Gasnikov A., Dvureche"}
+{"doc_id": "K08_03", "subj": "p-0039", "pred": "moc:citesBibliographicReference", "obj": "ref-11", "obj_quote": "Kamzolov D., Gasnikov A., Dvurech"}
+{"doc_id": "K08_03", "subj": "p-0039", "pred": "moc:citesBibliographicReference", "obj": "ref-12", "obj_quote": "Lin T., Jin C., Jordan M. Near-op"}
+{"doc_id": "K08_03", "subj": "p-0089", "pred": "moc:refersToFormula", "obj": "f-0015"}
+{"doc_id": "K08_03", "subj": "p-0089", "pred": "moc:citesBibliographicReference", "obj": "ref-17", "obj_quote": "Nesterov Yu. Implementable tensor"}
+{"doc_id": "K08_03", "subj": "p-0107", "pred": "moc:refersToTheorem", "obj": "st-0001", "obj_quote": "Теорема 1. Пусть yk – выход Алгор"}
+{"doc_id": "K08_03", "subj": "p-0107", "pred": "moc:refersToFormula", "obj": "f-0010"}
+{"doc_id": "K08_04", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0017", "subj_quote": "Proof of Lemma 5. Let F = (A\n\n.∪B"}
+{"doc_id": "K08_04", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0007", "subj_quote": "Proof of Lemma 5. Let F = (A\n\n.∪B", "obj_quote": "Lemma 7 (G is Ramsey [SZZ10]).\n\n•"}
+{"doc_id": "K08_04", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Proof of Lemma 5. Let F = (A\n\n.∪B", "obj_quote": "Lemma 6 (G is sparse). The graph "}
+{"doc_id": "K08_04", "subj": "prf-0003", "pred": "moc:refersToFormula", "obj": "f-0033", "subj_quote": "Proof. We define a sequence of mu"}
+{"doc_id": "K08_04", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0011", "subj_quote": "Proof of Proposition 9. Let G be ", "obj_quote": "Lemma 10 (Contraction lemma). Let"}
+{"doc_id": "K08_04", "subj": "prf-0004", "pred": "moc:usesTheorem", "obj": "st-0008", "subj_quote": "Proof of Proposition 9. Let G be ", "obj_quote": "Theorem 8 (Nash-Williams’ arboric"}
+{"doc_id": "K08_04", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0030", "subj_quote": "Proof. We prove the contrapositiv"}
+{"doc_id": "K08_04", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0044", "subj_quote": "Proof. We prove the contrapositiv"}
+{"doc_id": "K08_04", "subj": "prf-0006", "pred": "moc:usesLemma", "obj": "st-0012", "subj_quote": "Proof of Theorem 2: lower bound f", "obj_quote": "Lemma 11 (Small m-density implies"}
+{"doc_id": "K08_04", "subj": "prf-0006", "pred": "moc:usesResult", "obj": "st-0009", "subj_quote": "Proof of Theorem 2: lower bound f", "obj_quote": "Proposition 9 (Partition into Cℓ-"}
+{"doc_id": "K08_04", "subj": "prf-0009", "pred": "moc:usesLemma", "obj": "st-0011", "subj_quote": "Proof of Proposition 12. Let G be", "obj_quote": "Lemma 10 (Contraction lemma). Let"}
+{"doc_id": "K08_04", "subj": "prf-0009", "pred": "moc:usesTheorem", "obj": "st-0008", "subj_quote": "Proof of Proposition 12. Let G be", "obj_quote": "Theorem 8 (Nash-Williams’ arboric"}
+{"doc_id": "K08_04", "subj": "prf-0009", "pred": "moc:usesLemma", "obj": "st-0014", "subj_quote": "Proof of Proposition 12. Let G be", "obj_quote": "Lemma 13 (Ka,b-free union of fore"}
+{"doc_id": "K08_04", "subj": "prf-0010", "pred": "moc:usesLemma", "obj": "st-0012", "subj_quote": "Proof of Theorem 1: lower bound. ", "obj_quote": "Lemma 11 (Small m-density implies"}
+{"doc_id": "K08_04", "subj": "prf-0010", "pred": "moc:usesResult", "obj": "st-0013", "subj_quote": "Proof of Theorem 1: lower bound. ", "obj_quote": "Proposition 12 (Partition into Ka"}
+{"doc_id": "K08_04", "subj": "prf-0011", "pred": "moc:usesLemma", "obj": "st-0011", "subj_quote": "Proof of Proposition 14. Let G be", "obj_quote": "Lemma 10 (Contraction lemma). Let"}
+{"doc_id": "K08_04", "subj": "prf-0011", "pred": "moc:usesTheorem", "obj": "st-0008", "subj_quote": "Proof of Proposition 14. Let G be", "obj_quote": "Theorem 8 (Nash-Williams’ arboric"}
+{"doc_id": "K08_04", "subj": "prf-0012", "pred": "moc:usesLemma", "obj": "st-0012", "subj_quote": "Proof of Theorem 3: lower bound. ", "obj_quote": "Lemma 11 (Small m-density implies"}
+{"doc_id": "K08_04", "subj": "prf-0012", "pred": "moc:usesResult", "obj": "st-0015", "subj_quote": "Proof of Theorem 3: lower bound. ", "obj_quote": "Proposition 14 (Partition into Pℓ"}
+{"doc_id": "K08_04", "subj": "prf-0013", "pred": "moc:refersToFormula", "obj": "f-0066", "subj_quote": "Proof. We fix an r-coloring of th"}
+{"doc_id": "K08_04", "subj": "prf-0013", "pred": "moc:refersToFormula", "obj": "f-0067", "subj_quote": "Proof. We fix an r-coloring of th"}
+{"doc_id": "K08_04", "subj": "prf-0014", "pred": "moc:usesDefinition", "obj": "def-0004", "subj_quote": "Proof of Lemma 17. Note that we c", "obj_quote": "Definition 16. Let ℓ≥3, k ≥2 and "}
+{"doc_id": "K08_04", "subj": "prf-0014", "pred": "moc:refersToFigure", "obj": "cap-0001", "subj_quote": "Proof of Lemma 17. Note that we c", "obj_quote": "Figure 1. Illustration of Definit"}
+{"doc_id": "K08_04", "subj": "prf-0014", "pred": "moc:usesLemma", "obj": "st-0018", "subj_quote": "Proof of Lemma 17. Note that we c", "obj_quote": "Lemma 18 (Arboricity and orientat"}
+{"doc_id": "K08_04", "subj": "prf-0014", "pred": "moc:refersToFormula", "obj": "f-0001", "subj_quote": "Proof of Lemma 17. Note that we c"}
+{"doc_id": "K08_04", "subj": "prf-0014", "pred": "moc:refersToFormula", "obj": "f-0029", "subj_quote": "Proof of Lemma 17. Note that we c"}
+{"doc_id": "K08_04", "subj": "prf-0015", "pred": "moc:refersToFigure", "obj": "cap-0001", "subj_quote": "Proof. For the reader’s convenien", "obj_quote": "Figure 1. Illustration of Definit"}
+{"doc_id": "K08_04", "subj": "prf-0015", "pred": "moc:usesDefinition", "obj": "def-0004", "subj_quote": "Proof. For the reader’s convenien", "obj_quote": "Definition 16. Let ℓ≥3, k ≥2 and "}
+{"doc_id": "K08_04", "subj": "prf-0015", "pred": "moc:usesLemma", "obj": "st-0016", "subj_quote": "Proof. For the reader’s convenien", "obj_quote": "Lemma 15 (G(n, k, m) contains a s"}
+{"doc_id": "K08_04", "subj": "prf-0015", "pred": "moc:refersToFormula", "obj": "f-0087", "subj_quote": "Proof. For the reader’s convenien"}
+{"doc_id": "K08_04", "subj": "prf-0016", "pred": "moc:usesLemma", "obj": "st-0017", "subj_quote": "Proof of Theorem 3: upper bound. ", "obj_quote": "Lemma 17 (G∗is sparse). The graph"}
+{"doc_id": "K08_04", "subj": "prf-0016", "pred": "moc:usesLemma", "obj": "st-0019", "subj_quote": "Proof of Theorem 3: upper bound. ", "obj_quote": "Lemma 19 (G∗is Ramsey). Let ℓ≥3 a"}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToSection", "obj": "sec-0002", "obj_quote": "2. Some useful general bounds\n\nWe"}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToTheorem", "obj": "st-0002", "obj_quote": "Theorem 2 (Cycles). For any even "}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToSection", "obj": "sec-0003", "obj_quote": "3. Proof of Theorem 2\n\nThe upper "}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToTheorem", "obj": "st-0001", "obj_quote": "Theorem 1 (Complete bipartite gra"}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToSection", "obj": "sec-0004", "obj_quote": "4. Proof of Theorem 1\n\nThe upper "}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToSection", "obj": "sec-0005", "obj_quote": "5. Proof of Theorem 3\n\n5.1. Lower"}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToTheorem", "obj": "st-0003", "obj_quote": "Theorem 3 (Paths). For any intege"}
+{"doc_id": "K08_04", "subj": "p-0043", "pred": "moc:refersToSection", "obj": "sec-0006", "obj_quote": "6. Concluding remarks and open qu"}
+{"doc_id": "K08_04", "subj": "p-0125", "pred": "moc:refersToStatement", "obj": "st-0013", "obj_quote": "Proposition 12 (Partition into Ka"}
+{"doc_id": "K08_04", "subj": "p-0125", "pred": "moc:refersToStatement", "obj": "st-0009", "obj_quote": "Proposition 9 (Partition into Cℓ-"}
+{"doc_id": "K08_04", "subj": "p-0125", "pred": "moc:refersToSection", "obj": "sec-0003", "obj_quote": "3. Proof of Theorem 2\n\nThe upper "}
+{"doc_id": "K08_04", "subj": "p-0196", "pred": "moc:refersToFormula", "obj": "f-0093"}
+{"doc_id": "K08_04", "subj": "p-0196", "pred": "moc:refersToFormula", "obj": "f-0004"}
+{"doc_id": "K08_04", "subj": "p-0196", "pred": "moc:refersToFormula", "obj": "f-0006"}
+{"doc_id": "K08_05", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0004", "subj_quote": "Proof of Theorem 1.\n\nConsider a 2", "obj_quote": "Lemma 4. (Lemma 1.5 in [15]) Supp"}
+{"doc_id": "K08_05", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Proof of Theorem 1.\n\nConsider a 2", "obj_quote": "Lemma 2. For 1 ≤m ≤n, R(c(nK3), m"}
+{"doc_id": "K08_05", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-07", "subj_quote": "Proof.\n\nWe prove by induction on ", "obj_quote": "K. Corradi, A. Hajnal, On the max"}
+{"doc_id": "K08_05", "subj": "prf-0005", "pred": "moc:usesLemma", "obj": "st-0004", "subj_quote": "Proof.\n\nAgain suppose we have a 2", "obj_quote": "Lemma 4. (Lemma 1.5 in [15]) Supp"}
+{"doc_id": "K08_05", "subj": "prf-0005", "pred": "moc:usesLemma", "obj": "st-0007", "subj_quote": "Proof.\n\nAgain suppose we have a 2", "obj_quote": "Lemma 6. For n ≥2, 1 ≤t ≤n, R(nK3"}
+{"doc_id": "K08_05", "subj": "prf-0005", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Proof.\n\nAgain suppose we have a 2", "obj_quote": "Lemma 5. For 1 ≤m ≤n, 0 ≤t ≤n, R("}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-02", "obj_quote": "J. Balog, J. Bar´at, D. Gerbner, "}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "A. Figaj, T. Luczak, The Ramsey n"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-11", "obj_quote": "A. Gy´arf´as, J. Lehel, G. N. S´a"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-12", "obj_quote": "A. Gy´arf´as, M. Ruszink´o, G. N."}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-13", "obj_quote": "A. Gy´arf´as, M. Ruszink´o, G. N. S´ark¨ozy, E. Szemer´edi, Thre"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-14", "obj_quote": "A. Gy´arf´as, M. Ruszink´o, G. N. S´ark¨ozy, E. Szemer´edi, Part"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-15", "obj_quote": "A. Gy´arf´as, G. N. S´ark¨ozy, St"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-16", "obj_quote": "A. Gy´arf´as, G. N. S´ark¨ozy, E."}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-22", "obj_quote": "T.  Luczak, R(Cn, Cn, Cn) ≤(4 + o"}
+{"doc_id": "K08_05", "subj": "p-0028", "pred": "moc:citesBibliographicReference", "obj": "ref-10", "obj_quote": "L. Gerencs´er, A. Gy´arf´as, On R"}
+{"doc_id": "K08_05", "subj": "p-0048", "pred": "moc:refersToTheorem", "obj": "st-0003", "obj_quote": "Theorem 3. For every fixed η > 0 "}
+{"doc_id": "K08_05", "subj": "p-0048", "pred": "moc:refersToTheorem", "obj": "st-0001", "obj_quote": "Theorem 1. For n ≥2, R(c(nK3), c("}
+{"doc_id": "K08_05", "subj": "p-0142", "pred": "moc:refersToStatement", "obj": "st-0011", "obj_quote": "Lemma 10. For every δ > 0 there e"}
+{"doc_id": "K08_06", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0011", "subj_quote": "Proof. Define an (r, r −2)-colour", "obj_quote": "Lemma 2.5. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_06", "subj": "prf-0005", "pred": "moc:usesLemma", "obj": "st-0008", "subj_quote": "Proof of Lemma 3.1. Let ϕ be an (", "obj_quote": "Lemma 2.2. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_06", "subj": "prf-0007", "pred": "moc:usesLemma", "obj": "st-0016", "subj_quote": "Proof. Apply Lemma 3.3, for simpl", "obj_quote": "Lemma 3.3. Suppose k < r/2 and le"}
+{"doc_id": "K08_06", "subj": "prf-0007", "pred": "moc:usesLemma", "obj": "st-0014", "subj_quote": "Proof. Apply Lemma 3.3, for simpl", "obj_quote": "Lemma 3.1. For all n, m, we have "}
+{"doc_id": "K08_06", "subj": "prf-0008", "pred": "moc:usesLemma", "obj": "st-0008", "subj_quote": "Proof of Lemma 3.2. Let A, B be t", "obj_quote": "Lemma 2.2. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_06", "subj": "prf-0008", "pred": "moc:refersToFormula", "obj": "f-0013", "subj_quote": "Proof of Lemma 3.2. Let A, B be t"}
+{"doc_id": "K08_06", "subj": "prf-0008", "pred": "moc:usesLemma", "obj": "st-0017", "subj_quote": "Proof of Lemma 3.2. Let A, B be t", "obj_quote": "Lemma 3.4. Suppose k < r/2 and le"}
+{"doc_id": "K08_06", "subj": "prf-0010", "pred": "moc:usesLemma", "obj": "st-0010", "subj_quote": "Proof. By Lemma 2.4 it suffices t", "obj_quote": "Lemma 2.4. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_06", "subj": "prf-0010", "pred": "moc:refersToFormula", "obj": "f-0020", "subj_quote": "Proof. By Lemma 2.4 it suffices t"}
+{"doc_id": "K08_06", "subj": "prf-0010", "pred": "moc:refersToFormula", "obj": "f-0021", "subj_quote": "Proof. By Lemma 2.4 it suffices t"}
+{"doc_id": "K08_06", "subj": "prf-0013", "pred": "moc:usesLemma", "obj": "st-0013", "subj_quote": "Proof of Theorem 1.3. By Lemma 2.", "obj_quote": "Lemma 2.7. For every r ≥3 and n ≥"}
+{"doc_id": "K08_06", "subj": "prf-0013", "pred": "moc:usesTheorem", "obj": "st-0021", "subj_quote": "Proof of Theorem 1.3. By Lemma 2.", "obj_quote": "Theorem 5.2. Let ϕ be a t-critica"}
+{"doc_id": "K08_06", "subj": "prf-0013", "pred": "moc:usesLemma", "obj": "st-0020", "subj_quote": "Proof of Theorem 1.3. By Lemma 2.", "obj_quote": "Lemma 5.1. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_06", "subj": "prf-0014", "pred": "moc:usesTheorem", "obj": "st-0005", "subj_quote": "Proof. Given an (r, k)-coloured K", "obj_quote": "Theorem 1.5. For all r, k, n, m,"}
+{"doc_id": "K08_06", "subj": "prf-0018", "pred": "moc:refersToFormula", "obj": "f-0048", "subj_quote": "Proof. By (13), we only have to s"}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:refersToStatement", "obj": "st-0002", "obj_quote": "Conjecture 1.2. For all n ≥1 and "}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:refersToStatement", "obj": "st-0013", "obj_quote": "Lemma 2.7. For every r ≥3 and n ≥"}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:citesBibliographicReference", "obj": "ref-18", "obj_quote": "Kir´aly, Z. Monochromatic compone"}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:refersToStatement", "obj": "st-0022", "obj_quote": "Lemma 5.3. If k ≥(r −1)/2 then tc"}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:refersToStatement", "obj": "st-0023", "obj_quote": "Lemma 5.4. If k = r/2 −1 and k ≥2"}
+{"doc_id": "K08_06", "subj": "p-0025", "pred": "moc:citesBibliographicReference", "obj": "ref-19", "obj_quote": "Kir´aly, Z., and T´othm´er´esz, L"}
+{"doc_id": "K08_06", "subj": "p-0044", "pred": "moc:refersToStatement", "obj": "st-0026", "obj_quote": "Corollary 6.3. We have r4,2(K3) ="}
+{"doc_id": "K08_06", "subj": "p-0044", "pred": "moc:refersToTheorem", "obj": "st-0025", "obj_quote": "Theorem 6.2. If ℓis odd and k ≥2,"}
+{"doc_id": "K08_06", "subj": "p-0044", "pred": "moc:refersToStatement", "obj": "st-0028", "obj_quote": "Proposition 7.4. For all k ≥2 and"}
+{"doc_id": "K08_06", "subj": "p-0126", "pred": "moc:refersToTheorem", "obj": "st-0006", "obj_quote": "Theorem 1.6. For each r, k with r"}
+{"doc_id": "K08_06", "subj": "p-0126", "pred": "moc:refersToStatement", "obj": "st-0018", "obj_quote": "Lemma 4.1. For every r, k, n, m w"}
+{"doc_id": "K08_06", "subj": "p-0126", "pred": "moc:refersToStatement", "obj": "st-0019", "obj_quote": "Lemma 4.2. For every r, k with r "}
+{"doc_id": "K08_06", "subj": "p-0126", "pred": "moc:refersToStatement", "obj": "st-0010", "obj_quote": "Lemma 2.4. Let ϕ be an (r, k)-col"}
+{"doc_id": "K08_07", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Proof. It suffices to show that t", "obj_quote": "Lemma 3.2. Let T be a tree, with "}
+{"doc_id": "K08_07", "subj": "prf-0003", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Proof. We proceed by induction on", "obj_quote": "Lemma 3.2. Let T be a tree, with "}
+{"doc_id": "K08_07", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0005", "subj_quote": "Proof. We proceed by induction on |E|. If |E| = ", "obj_quote": "Lemma 3.4. Let T be a tree with c"}
+{"doc_id": "K08_07", "subj": "prf-0005", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Proof. It suffices to prove that,", "obj_quote": "Lemma 3.5. Let G = (V, E) be a co"}
+{"doc_id": "K08_07", "subj": "prf-0006", "pred": "moc:usesLemma", "obj": "st-0004", "subj_quote": "Proof of Theorem 3.1. The proof f", "obj_quote": "Lemma 3.3. Let G be a connected g"}
+{"doc_id": "K08_07", "subj": "prf-0006", "pred": "moc:usesLemma", "obj": "st-0007", "subj_quote": "Proof of Theorem 3.1. The proof f", "obj_quote": "Lemma 3.6. Let G be a connected g"}
+{"doc_id": "K08_07", "subj": "prf-0007", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Proof. First note that, by Theore", "obj_quote": "Theorem 3.1. Let G be a connected"}
+{"doc_id": "K08_07", "subj": "prf-0007", "pred": "moc:usesLemma", "obj": "st-0002", "subj_quote": "Proof. First note that, by Theore", "obj_quote": "Lemma 3.2. Let T be a tree, with "}
+{"doc_id": "K08_07", "subj": "prf-0008", "pred": "moc:usesResult", "obj": "st-0008", "subj_quote": "Proof. If A ∩B = ∅then the result", "obj_quote": "Corollary 3.7. Let G be a connect"}
+{"doc_id": "K08_07", "subj": "prf-0009", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Proof. As H is a connected spanni", "obj_quote": "Theorem 3.1. Let G be a connected"}
+{"doc_id": "K08_07", "subj": "prf-0010", "pred": "moc:usesResult", "obj": "st-0010", "subj_quote": "Proof. Set H′ to be the subgraph ", "obj_quote": "Corollary 3.9. Let G be a connect"}
+{"doc_id": "K08_07", "subj": "prf-0010", "pred": "moc:refersToFormula", "obj": "f-0054", "subj_quote": "Proof. Set H′ to be the subgraph "}
+{"doc_id": "K08_07", "subj": "prf-0011", "pred": "moc:usesResult", "obj": "st-0011", "subj_quote": "Proof. We begin by showing that m", "obj_quote": "Corollary 3.10. Let G be a connec"}
+{"doc_id": "K08_07", "subj": "prf-0011", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Proof. We begin by showing that m", "obj_quote": "Theorem 3.1. Let G be a connected"}
+{"doc_id": "K08_07", "subj": "prf-0012", "pred": "moc:usesResult", "obj": "st-0008", "subj_quote": "Proof. Note that we may assume wi", "obj_quote": "Corollary 3.7. Let G be a connect"}
+{"doc_id": "K08_07", "subj": "prf-0012", "pred": "moc:refersToFormula", "obj": "f-0064", "subj_quote": "Proof. Note that we may assume wi"}
+{"doc_id": "K08_07", "subj": "prf-0013", "pred": "moc:citesBibliographicReference", "obj": "ref-08", "subj_quote": "Proof. We define a set of states ", "obj_quote": "T. Cormen, C. Leiserson and R. Ri"}
+{"doc_id": "K08_07", "subj": "prf-0014", "pred": "moc:usesResult", "obj": "st-0012", "subj_quote": "Proof. We demonstrate a dynamic p", "obj_quote": "Corollary 3.11. Let G be a connec"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-01", "obj_quote": "Flood It Game, http://floodit.app"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-02", "obj_quote": "Flood It! 2, available at http://"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-03", "obj_quote": "Flood It!, available at https://m"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-04", "obj_quote": "Mad Virus, http://www.bubblebox.c"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-06", "obj_quote": "A. Born, Flash application for th"}
+{"doc_id": "K08_07", "subj": "p-0015", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "R. Fleischer and G. Woeginger, An"}
+{"doc_id": "K08_07", "subj": "p-0022", "pred": "moc:citesBibliographicReference", "obj": "ref-05", "obj_quote": "D. Arthur, R. Clifford, M. Jalsen"}
+{"doc_id": "K08_07", "subj": "p-0022", "pred": "moc:citesBibliographicReference", "obj": "ref-11", "obj_quote": "A. Lagoutte, Jeux d’inondation da"}
+{"doc_id": "K08_07", "subj": "p-0022", "pred": "moc:citesBibliographicReference", "obj": "ref-12", "obj_quote": "A. Lagoutte, M. Noual, E. Thierry"}
+{"doc_id": "K08_07", "subj": "p-0022", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "R. Fleischer and G. Woeginger, An"}
+{"doc_id": "K08_07", "subj": "p-0186", "pred": "moc:refersToTheorem", "obj": "st-0013", "obj_quote": "Theorem 4.1. Let p be a polynomia"}
+{"doc_id": "K08_07", "subj": "p-0186", "pred": "moc:refersToStatement", "obj": "st-0009", "obj_quote": "Corollary 3.8. Let G be a connect"}
+{"doc_id": "K08_08", "subj": "prf-0001", "pred": "moc:refersToFigure", "obj": "cap-0001", "subj_quote": "Proof. Assume that G and G′ are t", "obj_quote": "Figure 1: Construction of a spann"}
+{"doc_id": "K08_08", "subj": "prf-0002", "pred": "moc:refersToFigure", "obj": "cap-0002", "subj_quote": "Proof. Let G be a connected graph", "obj_quote": "Figure 2: Construction of a spann"}
+{"doc_id": "K08_08", "subj": "prf-0002", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Proof. Let G be a connected graph", "obj_quote": "Lemma 3.2 Let G be a connected gr"}
+{"doc_id": "K08_08", "subj": "prf-0002", "pred": "moc:usesDefinition", "obj": "def-0002", "subj_quote": "Proof. Let G be a connected graph", "obj_quote": "Definition 3.1 Let G be a graph, "}
+{"doc_id": "K08_08", "subj": "prf-0004", "pred": "moc:usesResult", "obj": "st-0004", "subj_quote": "Proof. Suppose first that the gra", "obj_quote": "Proposition 2.3 [Proposition 3.4 "}
+{"doc_id": "K08_08", "subj": "prf-0004", "pred": "moc:usesTheorem", "obj": "st-0003", "subj_quote": "Proof. Suppose first that the gra", "obj_quote": "Theorem 2.2 [Theorem 2.4 of Fijav"}
+{"doc_id": "K08_08", "subj": "prf-0004", "pred": "moc:refersToFigure", "obj": "cap-0007", "subj_quote": "Proof. Suppose first that the gra", "obj_quote": "Figure 7: Construction from the p"}
+{"doc_id": "K08_08", "subj": "p-0018", "pred": "moc:citesBibliographicReference", "obj": "ref-28", "obj_quote": "O. Ore, A problem regarding the t"}
+{"doc_id": "K08_08", "subj": "p-0018", "pred": "moc:citesBibliographicReference", "obj": "ref-35", "obj_quote": "D. J. Troy, On traversing graphs,"}
+{"doc_id": "K08_08", "subj": "p-0018", "pred": "moc:citesBibliographicReference", "obj": "ref-07", "obj_quote": "R. B. Eggleton, D. K. Skilton, Do"}
+{"doc_id": "K08_08", "subj": "p-0018", "pred": "moc:citesBibliographicReference", "obj": "ref-34", "obj_quote": "C. Thomassen, Bidirectional retra"}
+{"doc_id": "K08_08", "subj": "p-0021", "pred": "moc:refersToTheorem", "obj": "st-0002", "obj_quote": "Theorem 1.2 [Theorem 3.3 of Thoma"}
+{"doc_id": "K08_08", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-08", "obj_quote": "J. Ellis-Monaghan, Transition pol"}
+{"doc_id": "K08_08", "subj": "p-0021", "pred": "moc:citesBibliographicReference", "obj": "ref-09", "obj_quote": "H. Fan, X. Zhu, Oriented walk dou"}
+{"doc_id": "K08_08", "subj": "p-0110", "pred": "moc:refersToStatement", "obj": "st-0008", "obj_quote": "Lemma 3.4 Let G be a connected gr"}
+{"doc_id": "K08_08", "subj": "p-0110", "pred": "moc:refersToFigure", "obj": "cap-0006", "obj_quote": "Figure 6: G′, G′′ and T ′, T ′′ a"}
+{"doc_id": "K08_09", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-05", "subj_quote": "Proof of Theorem 4.1. Step 1.\n\nAs", "obj_quote": "Vladimir Igorevich Bogachev. Gaus"}
+{"doc_id": "K08_09", "subj": "prf-0003", "pred": "moc:usesLemma", "obj": "st-0006", "subj_quote": "Proof of Theorem 4.1. Step 1.\n\nAs", "obj_quote": "Lemma 7.1. Let P, L ∈P(X) with P "}
+{"doc_id": "K08_09", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-38", "subj_quote": "Proof of Theorem 4.1. Step 1.\n\nAs", "obj_quote": "Barry Simon.\n\nOperator theory, vo"}
+{"doc_id": "K08_09", "subj": "prf-0003", "pred": "moc:refersToFormula", "obj": "f-0060", "subj_quote": "Proof of Theorem 4.1. Step 1.\n\nAs"}
+{"doc_id": "K08_09", "subj": "prf-0003", "pred": "moc:citesBibliographicReference", "obj": "ref-06", "subj_quote": "Proof of Theorem 4.1. Step 1.\n\nAs", "obj_quote": "C. Carmeli, E. De Vito, A. Toigo,"}
+{"doc_id": "K08_09", "subj": "prf-0004", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Proof of Corollary 4.2. The proof", "obj_quote": "Theorem 4.1. Let X be a locally c"}
+{"doc_id": "K08_09", "subj": "prf-0005", "pred": "moc:citesBibliographicReference", "obj": "ref-11", "subj_quote": "Proof of Proposition 5.1. We will", "obj_quote": "Moulines Eric, Francis Bach, and "}
+{"doc_id": "K08_09", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0076", "subj_quote": "Proof of Proposition 5.1. We will"}
+{"doc_id": "K08_09", "subj": "prf-0006", "pred": "moc:refersToFormula", "obj": "f-0098", "subj_quote": "Proof of Theorem 4.3. Assume P ̸="}
+{"doc_id": "K08_09", "subj": "prf-0006", "pred": "moc:citesBibliographicReference", "obj": "ref-03", "subj_quote": "Proof of Theorem 4.3. Assume P ̸=", "obj_quote": "Francis Bach. Information theory "}
+{"doc_id": "K08_09", "subj": "prf-0006", "pred": "moc:citesBibliographicReference", "obj": "ref-44", "subj_quote": "Proof of Theorem 4.3. Assume P ̸=", "obj_quote": "Kartik G Waghmare, Tomas Masak, a"}
+{"doc_id": "K08_09", "subj": "prf-0006", "pred": "moc:usesTheorem", "obj": "st-0001", "subj_quote": "Proof of Theorem 4.3. Assume P ̸=", "obj_quote": "Theorem 4.1. Let X be a locally c"}
+{"doc_id": "K08_09", "subj": "p-0026", "pred": "moc:citesBibliographicReference", "obj": "ref-27", "obj_quote": "Krikamol Muandet, Kenji Fukumizu,"}
+{"doc_id": "K08_09", "subj": "p-0026", "pred": "moc:citesBibliographicReference", "obj": "ref-03", "obj_quote": "Francis Bach. Information theory "}
+{"doc_id": "K08_09", "subj": "p-0026", "pred": "moc:citesBibliographicReference", "obj": "ref-14", "obj_quote": "Kenji Fukumizu, Francis R Bach, a"}
+{"doc_id": "K08_09", "subj": "p-0026", "pred": "moc:citesBibliographicReference", "obj": "ref-19", "obj_quote": "Arthur Gretton, Kenji Fukumizu, C"}
+{"doc_id": "K08_09", "subj": "p-0165", "pred": "moc:citesBibliographicReference", "obj": "ref-06", "obj_quote": "C. Carmeli, E. De Vito, A. Toigo,"}
+{"doc_id": "K08_09", "subj": "p-0214", "pred": "moc:refersToStatement", "obj": "st-0006", "obj_quote": "Lemma 7.1. Let P, L ∈P(X) with P "}
+{"doc_id": "K08_09", "subj": "p-0214", "pred": "moc:refersToStatement", "obj": "st-0007", "obj_quote": "Lemma 7.2. Let L be a non-atomic "}
+{"doc_id": "K08_10", "subj": "prf-0001", "pred": "moc:refersToFormula", "obj": "f-0008", "subj_quote": "Proof of Theorem 2.1\n\nproof By in"}
+{"doc_id": "K08_10", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0013", "subj_quote": "Proof of Theorem 2.2\n\nproof The s", "obj_quote": "m X i=1 αiyi = 0, ∥α∥0 ≤s, min α∈"}
+{"doc_id": "K08_10", "subj": "prf-0002", "pred": "moc:refersToFormula", "obj": "f-0028", "subj_quote": "Proof of Theorem 2.2\n\nproof The s"}
+{"doc_id": "K08_10", "subj": "prf-0004", "pred": "moc:citesBibliographicReference", "obj": "ref-50", "subj_quote": "Proof of Theorem 2.4\n\nproof a) It", "obj_quote": "A. Beck and Y. Eldar, Sparsity co"}
+{"doc_id": "K08_10", "subj": "prf-0004", "pred": "moc:usesLemma", "obj": "st-0008", "subj_quote": "Proof of Theorem 2.4\n\nproof a) It", "obj_quote": "Lemma A.1. Consider a feasible po"}
+{"doc_id": "K08_10", "subj": "prf-0004", "pred": "moc:refersToFormula", "obj": "f-0031", "subj_quote": "Proof of Theorem 2.4\n\nproof a) It"}
+{"doc_id": "K08_10", "subj": "prf-0004", "pred": "moc:refersToFormula", "obj": "f-0034", "subj_quote": "Proof of Theorem 2.4\n\nproof a) It"}
+{"doc_id": "K08_10", "subj": "prf-0005", "pred": "moc:refersToFormula", "obj": "f-0027", "subj_quote": "Proof of Theorem 3.1\n\nproof Consi"}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:refersToTable", "obj": "cap-0002", "obj_quote": "TABLE 2: Complexity of different "}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:citesBibliographicReference", "obj": "ref-20", "obj_quote": "Y. Lee and O. Mangasarian, RSVM: "}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:citesBibliographicReference", "obj": "ref-39", "obj_quote": "M. Tan, L. Wang, and I. W. Tsang,"}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:citesBibliographicReference", "obj": "ref-40", "obj_quote": "Z. Liu, D. Elashoff and S. Pianta"}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:citesBibliographicReference", "obj": "ref-37", "obj_quote": "S. Fine and K. Scheinberg, Effici"}
+{"doc_id": "K08_10", "subj": "p-0151", "pred": "moc:citesBibliographicReference", "obj": "ref-38", "obj_quote": "S. Zhang, R. Shah, and P. Wu, Ten"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-43", "obj_quote": "K. Pelckmans, J. Suykens, T. Gest"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-44", "obj_quote": "Y. Wu and Y. Liu, Robust truncate"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-45", "obj_quote": "K. Lin and C. Lin., A study on re"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-46", "obj_quote": "J. Yin and Q. Li, A semismooth Ne"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-47", "obj_quote": "C. Chang and C. Lin, LIBSVM: A li"}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-20", "obj_quote": "Y. Lee and O. Mangasarian, RSVM: "}
+{"doc_id": "K08_10", "subj": "p-0513", "pred": "moc:citesBibliographicReference", "obj": "ref-24", "obj_quote": "A. Cotter, S. Shalev-Shwartz and "}
+{"doc_id": "K08_10", "subj": "p-0186", "pred": "moc:refersToTheorem", "obj": "st-0004", "obj_quote": "Theorem 2.4. Consider a feasible "}
+{"doc_id": "K08_10", "subj": "p-0186", "pred": "moc:refersToFormula", "obj": "f-0013", "obj_quote": "m X i=1 αiyi = 0, ∥α∥0 ≤s, min α∈"}

@@ -1,0 +1,219 @@
+{
+  "stage": 5,
+  "profile": "pymupdf23",
+  "check": {
+    "module": "extract_references",
+    "docs": 10,
+    "errors": [],
+    "counts": {
+      "→moc:citesBibliographicReference": 376,
+      "→moc:refersToDefinition": 7,
+      "→moc:refersToStatement": 110,
+      "→moc:usesLemma": 50,
+      "→moc:usesDefinition": 5,
+      "→moc:refersToTheorem": 110,
+      "→moc:usesTheorem": 16,
+      "→moc:refersToFormula": 197,
+      "→moc:refersToSection": 10,
+      "→moc:usesResult": 24,
+      "→moc:refersToFigure": 23,
+      "→moc:hasConsequence": 2,
+      "→moc:refersToTable": 11,
+      "→moc:specializes": 1
+    },
+    "ms_per_doc": 26.6,
+    "passed": true
+  },
+  "score": {
+    "all": {
+      "tp": 249,
+      "fp": 12,
+      "fn": 1,
+      "n": 250,
+      "precision": 0.954,
+      "recall": 0.996,
+      "f1": 0.9746
+    },
+    "uses": {
+      "tp": 87,
+      "fp": 8,
+      "fn": 0,
+      "n": 87,
+      "precision": 0.9158,
+      "recall": 1.0,
+      "f1": 0.956
+    },
+    "bib": {
+      "tp": 78,
+      "fp": 4,
+      "fn": 0,
+      "n": 78,
+      "precision": 0.9512,
+      "recall": 1.0,
+      "f1": 0.975
+    },
+    "pdf": {
+      "tp": 119,
+      "fp": 4,
+      "fn": 1,
+      "n": 120,
+      "precision": 0.9675,
+      "recall": 0.9917,
+      "f1": 0.9794
+    }
+  },
+  "total": 942,
+  "proofs": 93,
+  "with_refs": 71,
+  "with_uses": 54,
+  "bridges": 7,
+  "dependencies": 95,
+  "missing": 17,
+  "issues": [
+    {
+      "doc_id": "K08_04",
+      "proof": "prf-0004",
+      "header": "Proposition 9",
+      "m07": "st-0009",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_05",
+      "proof": "prf-0002",
+      "header": "Theorem 1",
+      "m07": "st-0001",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_06",
+      "proof": "prf-0017",
+      "header": "Theorem 6.2",
+      "m07": "st-0024",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_08",
+      "proof": "prf-0003",
+      "header": "Theorem 1.1",
+      "m07": "st-0008",
+      "suggested": "st-0001"
+    },
+    {
+      "doc_id": "K08_09",
+      "proof": "prf-0003",
+      "header": "Theorem 4.1",
+      "m07": "st-0001",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0001",
+      "header": "Theorem 2.1",
+      "m07": "st-0007",
+      "suggested": "st-0001"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0002",
+      "header": "Theorem 2.2",
+      "m07": "st-0007",
+      "suggested": null
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0003",
+      "header": "Theorem 2.3",
+      "m07": "st-0007",
+      "suggested": "st-0003"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0004",
+      "header": "Theorem 2.4",
+      "m07": "st-0008",
+      "suggested": "st-0004"
+    },
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0005",
+      "header": "Theorem 3.1",
+      "m07": "st-0009",
+      "suggested": null
+    }
+  ],
+  "only_other": 17,
+  "self_raw": [
+    {
+      "doc_id": "K08_10",
+      "proof": "prf-0004",
+      "source": "st-0004",
+      "label": "Theorem 2.4",
+      "pred": "moc:usesLemma",
+      "target": "st-0008",
+      "used": "Lemma A.1",
+      "m07": "st-0008",
+      "m07_self": true,
+      "self_link": false,
+      "method": "rule",
+      "page": 13,
+      "quote": "Lemma A.1"
+    }
+  ],
+  "self_remaining": 0,
+  "local_errors": 0,
+  "semantic": [
+    [
+      "K08_07",
+      "Lemma 3.3",
+      "moc:hasConsequence",
+      "Theorem 3.1",
+      "Theorem 3.1. The proof follows immediately from Lemma 3.3"
+    ],
+    [
+      "K08_07",
+      "Lemma 3.6",
+      "moc:hasConsequence",
+      "Theorem 3.1",
+      "Theorem 3.1. The proof follows immediately from Lemma 3.3 and Lemma 3.6"
+    ],
+    [
+      "K08_08",
+      "Theorem 1.2",
+      "moc:specializes",
+      "Theorem 1.1",
+      "Theorem 1.2 is Theorem 1.1 for d = 1"
+    ]
+  ],
+  "seconds": {
+    "K08_01": 0.016,
+    "K08_02": 0.025,
+    "K08_03": 0.018,
+    "K08_04": 0.027,
+    "K08_05": 0.023,
+    "K08_06": 0.034,
+    "K08_07": 0.028,
+    "K08_08": 0.025,
+    "K08_09": 0.027,
+    "K08_10": 0.043
+  },
+  "decisions": [],
+  "counts": {},
+  "per_doc": {
+    "K08_01": 0,
+    "K08_02": 0,
+    "K08_03": 0,
+    "K08_04": 0,
+    "K08_05": 0,
+    "K08_06": 0,
+    "K08_07": 0,
+    "K08_08": 0,
+    "K08_09": 0,
+    "K08_10": 0
+  },
+  "scope": 123,
+  "n_gold": 250,
+  "versions": {
+    "base": 0.7726,
+    "rules": 0.9746
+  }
+}

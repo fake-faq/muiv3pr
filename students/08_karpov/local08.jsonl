@@ -1,0 +1,5 @@
+{"id": "local08-1", "query": "На какие теорему и лемму опирается доказательство теоремы 2 о функциях Морса?", "key": "K08_01/prf-0004", "quote": "По теореме 1 и лемме 2"}
+{"id": "local08-2", "query": "Как в доказательстве связаны W-разделимость квадратичной функции, лемма 5 и отделимость множества в графе?", "key": "K08_02/prf-0014", "quote": "С учетом леммы 5, W-разделимость функции"}
+{"id": "local08-3", "query": "Which two lemmas give the upper bound in the proof of Theorem 3 for sparse Ramsey graphs?", "key": "K08_04/prf-0016", "quote": "combining Lemma 17 and Lemma 19"}
+{"id": "local08-4", "query": "Где со ссылкой на Meeks и Scott обсуждается полиномиальная разрешимость Free-Flood-It?", "key": "K08_07/p-0286", "quote": "This proves a conjecture of Meeks and Scott [13]"}
+{"id": "local08-5", "query": "Which references are cited for the Fredholm-Carleman determinant of a symmetric operator?", "key": "K08_09/p-0247", "quote": "Fredholm-Carleman determinant [13, 37]"}
